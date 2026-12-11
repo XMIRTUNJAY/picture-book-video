@@ -238,6 +238,7 @@ def finish(run_id: int, book: str, plan: dict, dest: Path,
             print("DRY delete all artifacts of the run on GitHub")
         return dest
     tmp = Path(tempfile.mkdtemp(prefix=f"gh-render-{run_id}-"))
+    saved = False
     try:
         run(["gh", "run", "download", str(run_id), "-n", f"final-{book}",
              "-D", str(tmp)])
@@ -248,9 +249,13 @@ def finish(run_id: int, book: str, plan: dict, dest: Path,
         verify_mp4(mp4, plan)
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(mp4, dest)
+        saved = True
         print(f"saved {dest} ({dest.stat().st_size / 1e6:.1f} MB)")
     finally:
-        shutil.rmtree(tmp, ignore_errors=True)
+        if saved:
+            shutil.rmtree(tmp, ignore_errors=True)
+        else:
+            print(f"WARNING: download kept at {tmp} (copy failed)")
     if cleanup:
         cleanup_run_artifacts(run_id)
     return dest
