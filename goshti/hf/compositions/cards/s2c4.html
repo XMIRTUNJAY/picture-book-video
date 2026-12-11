@@ -93,15 +93,16 @@ main { position:absolute; top:122px; left:64px; right:64px; bottom:92px;
 .poem-title { font-size:68px; font-weight:700; line-height:1.05; color:var(--accent); }
 .poem-roman { font-family:'NotoSans'; font-size:23px; font-weight:700; letter-spacing:3px;
   text-transform:uppercase; color:var(--muted); margin-top:6px; }
-.lines-head { display:flex; align-items:center; gap:14px; margin-top:20px; }
+.lines-head { display:flex; align-items:center; gap:14px; margin-top:20px; width:fit-content;
+  background:rgba(255,248,236,.90); padding:7px 16px; border-radius:999px; }
 .lines-head .label { font-family:'NotoSans'; font-size:17px; font-weight:700;
   letter-spacing:2.5px; text-transform:uppercase; color:var(--accent); }
 .again { background:var(--mari); color:#5A3400; border-radius:999px; padding:5px 16px;
   font-size:19px; font-weight:700; }
 .lines { display:flex; flex-direction:column; gap:10px; margin-top:12px; }
 .pline { background:#fff; border:2px solid var(--line); border-radius:18px;
-  padding:10px 20px 12px; box-shadow:0 8px 20px rgba(45,27,21,.05); }
-.pline .mr { font-size:33px; font-weight:700; line-height:1.28; }
+  padding:9px 18px 10px; box-shadow:0 8px 20px rgba(45,27,21,.05); }
+.pline .mr { font-size:31px; font-weight:700; line-height:1.26; }
 .pline .roman { font-family:'NotoSans'; font-size:19px; color:var(--muted); margin-top:2px; }
 .pline:nth-child(odd) { transform:rotate(-1.1deg); }
 .pline:nth-child(even) { transform:rotate(1.1deg); }
@@ -141,6 +142,32 @@ main { position:absolute; top:122px; left:64px; right:64px; bottom:92px;
 .ask-box .qmr { font-size:34px; font-weight:700; margin-top:6px; line-height:1.3; }
 .ask-box .qroman { font-family:'NotoSans'; font-size:21px; color:#4E6B5A; margin-top:5px; }
 .example .label, .hindi-box .label, .lines-head .label { color:var(--accent-deep,var(--accent)); }
+.stage { position:absolute; inset:0; overflow:hidden; }
+.stage img.bg { width:100%; height:100%; object-fit:cover; display:block; }
+.scrim-top { position:absolute; left:0; right:0; top:0; height:360px; z-index:1;
+  background:linear-gradient(180deg, rgba(255,248,236,.96) 0%, rgba(255,248,236,.88) 45%, rgba(255,248,236,.45) 75%, rgba(255,248,236,0) 100%); }
+.brand small { color:#5F4A3E; }
+.scrim-bl { position:absolute; left:0; bottom:0; width:64%; height:64%; z-index:1;
+  background:linear-gradient(40deg, rgba(45,27,21,.45), rgba(45,27,21,0) 72%); }
+.poem-overlay { position:absolute; top:126px; left:64px; right:64px; bottom:48px; z-index:4; }
+.p-title-zone { position:absolute; left:0; top:0; width:920px;
+  background:rgba(255,248,236,.82); border-radius:20px; padding:14px 24px; }
+.p-lines-zone { position:absolute; left:0; top:168px; width:860px; }
+.p-hindi-zone { position:absolute; left:0; bottom:106px; width:860px; }
+.p-words-zone { position:absolute; left:0; bottom:0; width:860px; }
+.p-game-zone { position:absolute; right:0; bottom:0; width:740px; }
+.game { position:relative; }
+.confetti-layer { position:absolute; inset:0; pointer-events:none; overflow:visible; z-index:6; }
+.confetti-layer span { position:absolute; top:-14px; display:block; line-height:1; }
+.story-panel { position:absolute; left:64px; bottom:52px; width:920px; z-index:4;
+  background:rgba(255,252,240,.95); border:2px solid var(--line); border-radius:28px;
+  padding:26px 34px 28px; box-shadow:0 24px 60px rgba(45,27,21,.30); }
+.story-ask { position:absolute; right:64px; bottom:52px; width:740px; z-index:4; margin-top:0; }
+.spark { position:absolute; background:#FFD94D; z-index:3; line-height:1;
+  filter:drop-shadow(0 0 6px rgba(255,190,40,.85));
+  clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%); }
+.en-label { font-family:'NotoSans'; font-size:16px; font-weight:700; letter-spacing:2.5px;
+  text-transform:uppercase; color:var(--accent-deep,var(--accent)); }
 .contents-wrap { position:absolute; inset:0; display:flex; flex-direction:column;
   align-items:center; padding:64px 90px 54px; }
 .contents-wrap h1 { margin:0; font-size:92px; line-height:1; color:var(--ink); }
@@ -228,44 +255,45 @@ main { position:absolute; top:122px; left:64px; right:64px; bottom:92px;
 <div id="root" data-composition-id="s2c4" data-width="1920" data-height="1080" style="--accent:#22679E;--accent-soft:#E1F0FA;--accent-deep:#22679E">
   <div class="rail"><div class="fill" style="width:53.333%"></div></div>
   
+  <div class="stage" id="stageWrap"><img id="photo-img" class="bg" src="assets/images/img_11.webp" alt="तहानलेला कावळा" /></div>
+  <div class="scrim-top"></div><div class="scrim-bl"></div>
+  <span class="spark sp0" style="left:85.5%;top:25.0%;width:23px;height:30px"></span><span class="spark sp1" style="left:72.0%;top:16.3%;width:27px;height:28px"></span><span class="spark sp2" style="left:63.0%;top:23.5%;width:19px;height:29px"></span><span class="spark sp3" style="left:83.7%;top:23.3%;width:27px;height:27px"></span>
   
   <header>
     <div class="brand"><span class="mark">गो</span><span>मराठी गोष्टी<small>Learn Marathi</small></span></div>
     <div class="counter"><span class="catpill">गोष्ट 3 · SCENE 5/5</span><span class="count">17 / 30</span></div>
   </header>
-  <main>
-    <section class="left">
+  <div id="panel" class="story-panel">
       <div id="stitle" class="scene-title">तहानलेला कावळा · दृश्य 5</div>
       <div id="sent" class="sent">कावळा आनंदाने उडाला.</div>
       <div id="sentroman" class="sent-roman">Kavla anandane udala.</div>
       <div id="hibox" class="hindi-box"><div class="label">हिंदी अर्थ · Hindi meaning</div>
       <div class="txt">कौवा खुशी से उड़ गया।</div></div>
-      <div id="enbox" class="example"><div class="label">English meaning</div>
-      <div class="en" style="font-size:27px">Crow flew away happily.</div></div>
-    </section>
-    <section class="right">
-      <figure id="photo" class="photo">
-        <img src="assets/images/img_11.webp" alt="तहानलेला कावळा" />
-        <figcaption class="cap"><span>तहानलेला कावळा</span><span class="cap-sub">दृश्य 5 / 5</span></figcaption>
-      </figure>
-    </section>
-  </main>
+      <div id="enbox"><div class="en-label">English meaning</div>
+      <div class="en-line" style="margin-top:4px">Crow flew away happily.</div></div>
+  </div>
 </div>
 <script>
 (function(){
   var tl = gsap.timeline({paused:true});
 
+  gsap.set("#panel", {opacity:0, y:26});
   gsap.set("#stitle", {opacity:0, y:18});
   gsap.set("#sent", {opacity:0, scale:.9});
   gsap.set(["#sentroman","#hibox","#enbox"], {opacity:0, y:24});
-  gsap.set("#photo", {opacity:0, scale:1.035});
-  tl.to("#stitle", {opacity:1, y:0, duration:.4, ease:"power2.out"}, .05);
-  tl.to("#photo", {opacity:1, scale:1, duration:.5, ease:"power2.out"}, .12);
-  tl.to("#photo img", {scale:1.075, duration:10.462, ease:"none"}, 0);
+  gsap.set("#photo-img", {opacity:0, scale:1.18, xPercent:-1.5});
+  tl.to("#panel", {opacity:1, y:0, duration:.5, ease:"power2.out"}, .03);
+  tl.to("#stitle", {opacity:1, y:0, duration:.4, ease:"power2.out"}, .08);
+  tl.to("#photo-img", {opacity:1, duration:.5, ease:"power1.out"}, 0);
+  tl.to("#photo-img", {scale:1.26, xPercent:1.5, duration:10.942, ease:"none"}, 0);
+  tl.to(".sp0", {y:-24, opacity:.45, duration:1.6, yoyo:true, repeat:5, ease:"sine.inOut"}, 0.0);
+  tl.to(".sp1", {y:-24, opacity:.45, duration:1.6, yoyo:true, repeat:5, ease:"sine.inOut"}, 0.35);
+  tl.to(".sp2", {y:-24, opacity:.45, duration:1.6, yoyo:true, repeat:5, ease:"sine.inOut"}, 0.7);
+  tl.to(".sp3", {y:-24, opacity:.45, duration:1.6, yoyo:true, repeat:5, ease:"sine.inOut"}, 1.05);
   tl.to("#sent", {opacity:1, scale:1, duration:.5, ease:"back.out(1.5)"}, 0.5);
   tl.to("#sentroman", {opacity:1, y:0, duration:.4, ease:"power2.out"}, 0.75);
-  tl.to("#hibox", {opacity:1, y:0, duration:.45, ease:"power2.out"}, 3.778);
-  tl.to("#enbox", {opacity:1, y:0, duration:.45, ease:"power2.out"}, 6.862);
+  tl.to("#hibox", {opacity:1, y:0, duration:.45, ease:"power2.out"}, 4.066);
+  tl.to("#enbox", {opacity:1, y:0, duration:.45, ease:"power2.out"}, 7.342);
   tl.to(".rail .fill", {width:"56.667%", duration:.8, ease:"power2.out"}, 0);
 
   window.__timelines = window.__timelines || {};
