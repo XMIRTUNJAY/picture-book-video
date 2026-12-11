@@ -133,8 +133,9 @@ def wait_run(run_id: int, poll: int, dry=False) -> None:
         return
     while True:
         r = run(["gh", "run", "view", str(run_id), "--json",
-                 "status,conclusion", "-q", ".status + '/' + (.conclusion // '-')"])
-        state = r.stdout.strip()
+                 "status,conclusion"])
+        data = json.loads(r.stdout or "{}")
+        state = f"{data.get('status', '?')}/{(data.get('conclusion') or '-')}"
         print(f"run {run_id}: {state}", flush=True)
         status, _, conclusion = state.partition("/")
         if status == "completed":
