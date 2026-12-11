@@ -9,12 +9,10 @@ on:
   workflow_dispatch:
     inputs:
       book:
-        description: Book to render
+        description: Book bundle folder to render (e.g. goshti, kavita, varnamala)
         required: true
-        type: choice
-        options:
-          - goshti
-          - kavita
+        type: string
+        default: goshti
 
 permissions:
   contents: read
@@ -57,6 +55,7 @@ jobs:
           pip install playwright
           playwright install --with-deps chromium
           hyperframes browser ensure
+          sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Build segment project
         run: python3 tools/segment.py make "${{ matrix.dir }}" "${{ matrix.id }}" "work/${{ matrix.id }}"
       - name: Render segment
@@ -84,6 +83,8 @@ jobs:
           pattern: seg-${{ inputs.book }}-*
           path: segs
           merge-multiple: true
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Concat segments and mux audio
         run: |
           python3 tools/segment.py concat-list "${{ inputs.book }}" segs > concat.txt

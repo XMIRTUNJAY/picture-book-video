@@ -30,21 +30,47 @@ def load_plan(book_dir: Path) -> dict:
     return json.loads((book_dir / "plan.json").read_text(encoding="utf-8"))
 
 
+SEGMENT_SECONDS = 100.0  # greedy target for non-poem/story books
+
+
 def segments_for(plan: dict) -> list[list[dict]]:
-    is_poems = str(plan.get("sid", "")).startswith("KAV")
+    sid = str(plan.get("sid", ""))
+    if sid.startswith(("KAV", "GOS")):
+        return _segments_by_unit(plan, poems=sid.startswith("KAV"))
+    return _segments_greedy(plan, SEGMENT_SECONDS)
+
+
+def _segments_by_unit(plan: dict, poems: bool) -> list[list[dict]]:
     segs: list[list[dict]] = []
     cur: list[dict] = []
     for b in plan["blocks"]:
         if b["kind"] in ("intro", "contents", "recap", "cta"):
             cur.append(b)
             continue
-        starts_new = b["kind"] == "card" if is_poems else b["kind"] == "section"
+        starts_new = b["kind"] == "card" if poems else b["kind"] == "section"
         has_unit = any(x["kind"] not in ("intro", "contents") for x in cur)
         if starts_new and has_unit:
             segs.append(cur)
             cur = [b]
         else:
             cur.append(b)
+    if cur:
+        segs.append(cur)
+    return segs
+
+
+def _segments_greedy(plan: dict, target: float) -> list[list[dict]]:
+    """Any other book (varnamala, dhyana, course...): pack blocks in
+    order into ~target-second segments, cutting only at block edges."""
+    segs: list[list[dict]] = []
+    cur: list[dict] = []
+    acc = 0.0
+    for b in plan["blocks"]:
+        if cur and acc >= target:
+            segs.append(cur)
+            cur, acc = [], 0.0
+        cur.append(b)
+        acc += float(b["seconds"])
     if cur:
         segs.append(cur)
     return segs

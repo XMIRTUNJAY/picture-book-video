@@ -9,6 +9,13 @@ GitHub Actions renders it in parallel segments and concatenates.
 - `goshti/` — `GOS-FULL-01` (5 stories, ~8.4 min)
 - `tools/segment.py` — splits a built project into segment renders at
   plan block boundaries (see its docstring)
+- `tools/gh_render.py` — local driver for daily use: sync a built
+  project (`plan.json` + `hf/` + `audio/mix.wav`) into this repo,
+  dispatch the workflow, wait, download + verify the final MP4 locally,
+  then delete all GitHub artifacts of the run. Also `finish` (existing
+  run), `cleanup` (purge artifacts), and `status` subcommands; see
+  `gh_render.py --help`. Works for any book following the bundle
+  contract — poems, stories, varnamala, dhyana episodes, etc.
 - `.github/workflows/render.yml` — manual dispatch per book:
   prep → segment matrix renders → lossless concat → mux `audio/mix.wav`
   → final MP4 artifact
