@@ -131,9 +131,18 @@ def wait_run(run_id: int, poll: int, dry=False) -> None:
     if dry:
         print(f"DRY wait for run {run_id} (poll every {poll}s)")
         return
+    failures = 0
     while True:
         r = run(["gh", "run", "view", str(run_id), "--json",
-                 "status,conclusion"])
+                 "status,conclusion"], check=False)
+        if r.returncode != 0:
+            failures += 1
+            if failures > 10:
+                raise SystemExit(f"run {run_id}: gh api failed {failures} times in a row")
+            print(f"poll failed ({failures}/10), retrying in {poll}s...")
+            time.sleep(poll)
+            continue
+        failures = 0
         data = json.loads(r.stdout or "{}")
         state = f"{data.get('status', '?')}/{(data.get('conclusion') or '-')}"
         print(f"run {run_id}: {state}", flush=True)
