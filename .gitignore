@@ -1,0 +1,8 @@
+work/
+segs/
+*.mp4
+.HYPERFRAMES/
+.hyperframes/
+segments.json
+concat.txt
+__pycache__/

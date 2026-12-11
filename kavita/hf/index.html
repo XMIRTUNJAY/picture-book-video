@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<style>
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'NotoDeva'; src:url('assets/fonts/NotoSansDevanagari-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Bold.ttf'); font-weight:700; }
+:root { --cream:#FFF8EC; --ink:#2D1B15; --muted:#7A655B; --terra:#C4552D;
+  --terra-soft:#F8E2D8; --leaf:#3F7A4E; --leaf-soft:#E8F2E6; --mari:#E8A317;
+  --mari-soft:#FCEBC8; --line:#EADBC3; }
+* { box-sizing:border-box; }
+html,body { margin:0; width:1920px; height:1080px; overflow:hidden; }
+body { font-family:'Mukta',sans-serif; color:var(--ink); background:var(--cream); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden;
+  background:radial-gradient(1100px 720px at 16% 10%, #FFFDF8 0%, rgba(255,253,248,0) 62%),
+             linear-gradient(135deg,#FFF8EC 0%,#FDF1DE 100%); }
+#root:before { content:''; position:absolute; inset:0; pointer-events:none; opacity:.30;
+  background-image:radial-gradient(#D9C3A3 .55px, transparent .65px);
+  background-size:22px 22px; mix-blend-mode:multiply; }
+.rail { position:absolute; left:0; right:0; top:0; height:8px; background:#F1E2C9; z-index:9; }
+.rail .fill { height:100%; width:0; background:var(--accent,#C4552D);
+  border-radius:0 8px 8px 0; }
+header { position:absolute; top:10px; left:64px; right:64px; height:92px;
+  display:flex; align-items:center; justify-content:space-between; z-index:8; }
+.brand { display:flex; align-items:center; gap:16px; font-size:34px; font-weight:700; }
+.brand .mark { width:58px; height:58px; border-radius:50%; background:var(--terra);
+  color:#fff; display:grid; place-items:center; font-size:31px; line-height:1;
+  box-shadow:0 8px 20px rgba(196,85,45,.25); }
+.brand small { display:block; font-family:'NotoSans'; font-size:17px; font-weight:700;
+  letter-spacing:3px; color:var(--muted); text-transform:uppercase; margin-top:3px; }
+.counter { display:flex; align-items:center; gap:18px; }
+.catpill { padding:10px 22px; border-radius:999px; background:var(--accent-soft,#F8E2D8);
+  color:var(--accent,#C4552D); font-size:22px; font-weight:700; letter-spacing:1px; }
+.count { font-family:'NotoSans'; font-weight:700; font-size:24px; color:var(--muted); }
+main { position:absolute; top:122px; left:64px; right:64px; bottom:92px;
+  display:grid; grid-template-columns:800px 1fr; gap:54px; }
+.left { display:flex; flex-direction:column; justify-content:center; min-width:0; }
+.letter-stage { position:relative; height:334px; display:flex; align-items:center;
+  justify-content:center; }
+.halo { position:absolute; width:326px; height:326px; border-radius:50%;
+  z-index:0; pointer-events:none;
+  background:radial-gradient(circle, var(--accent-soft,#F8E2D8) 0%,
+             rgba(255,255,255,0) 70%); }
+#letter { position:relative; z-index:2; font-size:300px; font-weight:700;
+  line-height:.9; color:var(--accent,#C4552D); }
+#letter.long { font-size:245px; letter-spacing:-6px; }
+.translit { position:relative; z-index:2; text-align:center;
+  font-family:'NotoSans'; font-size:23px; font-weight:700;
+  letter-spacing:4px; text-transform:uppercase; color:var(--muted); margin-top:4px; }
+.word { text-align:center; font-size:70px; font-weight:700; line-height:1.08;
+  margin-top:8px; }
+.trilingual { display:flex; justify-content:center; align-items:center; gap:16px;
+  margin-top:4px; font-size:30px; font-weight:600; color:var(--muted); }
+.trilingual .hi { font-family:'NotoDeva'; }
+.trilingual .dot { color:#CDB79E; }
+.formula { align-self:center; margin-top:14px; background:var(--leaf-soft);
+  color:var(--leaf); padding:8px 24px; border-radius:999px; font-size:28px;
+  font-weight:700; }
+.note { margin-top:12px; background:var(--mari-soft); color:#6B4308;
+  padding:10px 20px; border-radius:16px; font-size:22px; line-height:1.35; }
+.example { margin-top:18px; background:#fff; border:2px solid var(--line);
+  border-radius:22px; padding:18px 24px; box-shadow:0 12px 30px rgba(45,27,21,.06); }
+.example .label { font-family:'NotoSans'; font-size:17px; font-weight:700;
+  letter-spacing:2.5px; text-transform:uppercase; color:var(--accent,#C4552D); }
+.example .mr { font-size:34px; font-weight:700; line-height:1.35; margin-top:6px; }
+.example .en { font-family:'NotoSans'; font-size:23px; color:var(--muted);
+  line-height:1.35; margin-top:4px; }
+.right { display:flex; flex-direction:column; justify-content:center; min-width:0; }
+.photo { position:relative; margin:0; height:604px; border-radius:32px; overflow:hidden;
+  border:10px solid #fff; background:#fff;
+  box-shadow:0 30px 70px rgba(45,27,21,.16); }
+.photo img { width:100%; height:100%; object-fit:cover; transform-origin:center center; }
+.photo .cap { position:absolute; left:0; right:0; bottom:0; padding:16px 24px;
+  display:flex; align-items:baseline; justify-content:space-between; gap:12px;
+  background:linear-gradient(transparent, rgba(45,27,21,.78)); color:#fff; }
+.photo .cap span:first-child { font-size:32px; font-weight:700; }
+.photo .cap .cap-sub { font-size:23px; font-weight:600; opacity:.92; }
+.discovery { margin-top:18px; background:var(--mari-soft); color:#6B4308;
+  border-radius:20px; padding:14px 22px; font-size:26px; font-weight:700;
+  line-height:1.35; }
+.discovery .q { display:inline-block; background:var(--mari); color:#fff;
+  border-radius:999px; padding:4px 14px; font-size:17px; font-weight:700;
+  letter-spacing:2px; text-transform:uppercase; margin-right:12px;
+  font-family:'NotoSans'; vertical-align:2px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="kavita_full" data-start="0"
+     data-duration="640.552" data-fps="24"
+     data-width="1920" data-height="1080" data-no-timeline>
+  <div id="scene-intro" data-composition-id="intro" data-composition-src="compositions/blocks/intro.html" data-start="0" data-duration="8" data-track-index="0"></div>
+  <div id="scene-contents" data-composition-id="contents" data-composition-src="compositions/blocks/contents.html" data-start="8" data-duration="8" data-track-index="0"></div>
+  <div id="scene-p00" data-composition-id="p00" data-composition-src="compositions/cards/p00.html" data-start="16" data-duration="62.212" data-track-index="0"></div>
+  <div id="scene-p01" data-composition-id="p01" data-composition-src="compositions/cards/p01.html" data-start="78.212" data-duration="61.78" data-track-index="0"></div>
+  <div id="scene-p02" data-composition-id="p02" data-composition-src="compositions/cards/p02.html" data-start="139.992" data-duration="60.172" data-track-index="0"></div>
+  <div id="scene-p03" data-composition-id="p03" data-composition-src="compositions/cards/p03.html" data-start="200.164" data-duration="61.612" data-track-index="0"></div>
+  <div id="scene-p04" data-composition-id="p04" data-composition-src="compositions/cards/p04.html" data-start="261.776" data-duration="61.588" data-track-index="0"></div>
+  <div id="scene-p05" data-composition-id="p05" data-composition-src="compositions/cards/p05.html" data-start="323.364" data-duration="58.444" data-track-index="0"></div>
+  <div id="scene-p06" data-composition-id="p06" data-composition-src="compositions/cards/p06.html" data-start="381.808" data-duration="61.732" data-track-index="0"></div>
+  <div id="scene-p07" data-composition-id="p07" data-composition-src="compositions/cards/p07.html" data-start="443.54" data-duration="56.692" data-track-index="0"></div>
+  <div id="scene-p08" data-composition-id="p08" data-composition-src="compositions/cards/p08.html" data-start="500.232" data-duration="61.804" data-track-index="0"></div>
+  <div id="scene-p09" data-composition-id="p09" data-composition-src="compositions/cards/p09.html" data-start="562.036" data-duration="61.516" data-track-index="0"></div>
+  <div id="scene-recap" data-composition-id="recap" data-composition-src="compositions/blocks/recap.html" data-start="623.552" data-duration="9" data-track-index="0"></div>
+  <div id="scene-cta" data-composition-id="cta" data-composition-src="compositions/blocks/cta.html" data-start="632.552" data-duration="8" data-track-index="0"></div>
+</div>
+</body>
+</html>

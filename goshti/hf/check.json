@@ -1,0 +1,3487 @@
+﻿{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 40
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 5,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 27.91,
+        "selector": "#scene-s0c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 907.94,
+          "top": 250.24,
+          "right": 1866.06,
+          "bottom": 859.76,
+          "width": 958.12,
+          "height": 609.52
+        },
+        "containerSelector": "#scene-s0c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 918,
+          "top": 253,
+          "right": 1856,
+          "bottom": 857,
+          "width": 938,
+          "height": 604
+        },
+        "overflow": {
+          "left": 10.06,
+          "right": 10.06,
+          "top": 2.76,
+          "bottom": 2.76
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "hf-media-8",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/s0c0.html",
+        "bbox": {
+          "x": 907.94,
+          "y": 250.24,
+          "width": 958.12,
+          "height": 609.52
+        },
+        "firstSeen": 27.91,
+        "lastSeen": 27.91,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.91
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 251.186,
+        "selector": "#scene-s2c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 909.36,
+          "top": 251.14,
+          "right": 1864.64,
+          "bottom": 858.86,
+          "width": 955.27,
+          "height": 607.71
+        },
+        "containerSelector": "#scene-s2c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 918,
+          "top": 253,
+          "right": 1856,
+          "bottom": 857,
+          "width": 938,
+          "height": 604
+        },
+        "overflow": {
+          "left": 8.64,
+          "right": 8.64
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "hf-media-22",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/s2c2.html",
+        "bbox": {
+          "x": 909.36,
+          "y": 251.14,
+          "width": 955.27,
+          "height": 607.71
+        },
+        "firstSeen": 251.186,
+        "lastSeen": 251.186,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          251.186
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 362.824,
+        "selector": "#scene-s3c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 905,
+          "top": 248.37,
+          "right": 1869,
+          "bottom": 861.63,
+          "width": 963.99,
+          "height": 613.26
+        },
+        "containerSelector": "#scene-s3c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 918,
+          "top": 253,
+          "right": 1856,
+          "bottom": 857,
+          "width": 938,
+          "height": 604
+        },
+        "overflow": {
+          "left": 13,
+          "right": 13,
+          "top": 4.63,
+          "bottom": 4.63
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "hf-media-30",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/s3c4.html",
+        "bbox": {
+          "x": 905,
+          "y": 248.37,
+          "width": 963.99,
+          "height": 613.26
+        },
+        "firstSeen": 362.824,
+        "lastSeen": 362.824,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          362.824
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 418.643,
+        "selector": "#scene-s4c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 901.61,
+          "top": 246.21,
+          "right": 1872.39,
+          "bottom": 863.79,
+          "width": 970.79,
+          "height": 617.58
+        },
+        "containerSelector": "#scene-s4c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 918,
+          "top": 253,
+          "right": 1856,
+          "bottom": 857,
+          "width": 938,
+          "height": 604
+        },
+        "overflow": {
+          "left": 16.39,
+          "right": 16.39,
+          "top": 6.79,
+          "bottom": 6.79
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "hf-media-33",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/s4c1.html",
+        "bbox": {
+          "x": 901.61,
+          "y": 246.21,
+          "width": 970.79,
+          "height": 617.58
+        },
+        "firstSeen": 418.643,
+        "lastSeen": 418.643,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          418.643
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 474.462,
+        "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 915.38,
+          "top": 255.47,
+          "right": 1858.62,
+          "bottom": 699.35,
+          "width": 943.25,
+          "height": 443.88
+        },
+        "containerSelector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 918,
+          "top": 251.41,
+          "right": 1856,
+          "bottom": 703.41,
+          "width": 938,
+          "height": 452
+        },
+        "overflow": {
+          "left": 2.62,
+          "right": 2.62
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "hf-media-37",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/s4m.html",
+        "bbox": {
+          "x": 915.38,
+          "y": 255.47,
+          "width": 943.25,
+          "height": 443.88
+        },
+        "firstSeen": 474.462,
+        "lastSeen": 474.462,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          474.462
+        ]
+      }
+    ],
+    "duration": 502.372,
+    "samples": [
+      27.91,
+      83.729,
+      139.548,
+      195.367,
+      251.186,
+      307.005,
+      362.824,
+      418.643,
+      474.462,
+      502.339
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 5,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      27.91,
+      139.548,
+      251.186,
+      362.824,
+      474.462
+    ],
+    "checked": 64,
+    "passed": 64
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 33,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 502 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"हळू पण नियमित जिंकतो\" at 21 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हळू पण नियमित जिंकतो",
+        "selector": "div.sgrid > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/blocks/contents.html",
+        "bbox": {
+          "x": 109,
+          "y": 624.39,
+          "width": 172.86,
+          "height": 35
+        },
+        "time": 9.226,
+        "times": [
+          9.226,
+          9.226,
+          9.226,
+          9.226,
+          9.226
+        ],
+        "fontPx": 21,
+        "floorPx": 28,
+        "seconds": 5.032,
+        "elements": [
+          {
+            "selector": "div.sgrid > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "हळू पण नियमित जिंकतो",
+            "fontPx": 21,
+            "time": 9.226,
+            "seconds": 5.032
+          },
+          {
+            "selector": "div.sgrid > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "छोटा मित्रही मोठी मदत करू शकतो",
+            "fontPx": 21,
+            "time": 9.226,
+            "seconds": 5.032
+          },
+          {
+            "selector": "div.sgrid > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "हुशारीने प्रश्न सुटतो",
+            "fontPx": 21,
+            "time": 9.226,
+            "seconds": 5.032
+          },
+          {
+            "selector": "div.sgrid > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "जे मिळत नाही त्याला वाईट म्हणू नये",
+            "fontPx": 21.02,
+            "time": 9.226,
+            "seconds": 5.032
+          },
+          {
+            "selector": "div.sgrid > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "हुशारीने अडचण सुटते",
+            "fontPx": 21.11,
+            "time": 9.226,
+            "seconds": 5.032
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s0c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s0c0.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 26.838,
+        "times": [
+          22.644,
+          22.644,
+          22.644,
+          22.644,
+          22.644,
+          26.838,
+          26.838,
+          30.193,
+          30.193
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 4.194,
+        "elements": [
+          {
+            "selector": "#scene-s0c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 26.838,
+            "seconds": 4.194
+          },
+          {
+            "selector": "#scene-s0c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 22.644,
+            "seconds": 8.388
+          },
+          {
+            "selector": "#scene-s0c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 30.193,
+            "seconds": 0.839
+          },
+          {
+            "selector": "#scene-s0c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 1 · SCENE 1/5",
+            "fontPx": 22,
+            "time": 22.644,
+            "seconds": 8.388
+          },
+          {
+            "selector": "#scene-s0c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 1 / 5",
+            "fontPx": 23,
+            "time": 22.644,
+            "seconds": 8.388
+          },
+          {
+            "selector": "#scene-s0c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "1 / 30",
+            "fontPx": 24,
+            "time": 22.644,
+            "seconds": 8.388
+          },
+          {
+            "selector": "#scene-s0c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "खरगोश बोला, मैं सबसे तेज़ हूँ!",
+            "fontPx": 26,
+            "time": 26.838,
+            "seconds": 4.194
+          },
+          {
+            "selector": "#scene-s0c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Sasa mhanala, mi saglyat vegwan!",
+            "fontPx": 27,
+            "time": 22.644,
+            "seconds": 8.388
+          },
+          {
+            "selector": "#scene-s0c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Rabbit said, I am the fastest!",
+            "fontPx": 27,
+            "time": 30.193,
+            "seconds": 0.839
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s0c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s0c1.html",
+        "bbox": {
+          "x": 86,
+          "y": 598.77,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 41.934,
+        "times": [
+          33.547,
+          33.547,
+          33.547,
+          33.547,
+          36.902,
+          41.934,
+          41.934,
+          49.482,
+          49.482
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 8.387,
+        "elements": [
+          {
+            "selector": "#scene-s0c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 41.934,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s0c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 33.547,
+            "seconds": 16.774
+          },
+          {
+            "selector": "#scene-s0c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 49.482,
+            "seconds": 0.839
+          },
+          {
+            "selector": "#scene-s0c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 1 · SCENE 2/5",
+            "fontPx": 22,
+            "time": 33.547,
+            "seconds": 16.774
+          },
+          {
+            "selector": "#scene-s0c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 2 / 5",
+            "fontPx": 23,
+            "time": 33.547,
+            "seconds": 16.774
+          },
+          {
+            "selector": "#scene-s0c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "2 / 30",
+            "fontPx": 24,
+            "time": 33.547,
+            "seconds": 16.774
+          },
+          {
+            "selector": "#scene-s0c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "दौड़ शुरू हुई। खरगोश भागा, कछुआ धीरे धीरे चला।",
+            "fontPx": 26,
+            "time": 41.934,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s0c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Sharyat suru zali. Sasa dhawla, kasav halu halu chalala.",
+            "fontPx": 27,
+            "time": 36.902,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s0c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "The race started. Rabbit ran, tortoise walked slowly.",
+            "fontPx": 27,
+            "time": 49.482,
+            "seconds": 0.839
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s0c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s0c2.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 57.031,
+        "times": [
+          51.998,
+          51.998,
+          51.998,
+          51.998,
+          51.998,
+          57.031,
+          57.031,
+          62.063,
+          62.063
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 7.548,
+        "elements": [
+          {
+            "selector": "#scene-s0c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 57.031,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s0c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 51.998,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s0c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 62.063,
+            "seconds": 2.516
+          },
+          {
+            "selector": "#scene-s0c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 1 · SCENE 3/5",
+            "fontPx": 22,
+            "time": 51.998,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s0c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 3 / 5",
+            "fontPx": 23,
+            "time": 51.998,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s0c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "3 / 30",
+            "fontPx": 24,
+            "time": 51.998,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s0c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "खरगोश पेड़ के नीचे सो गया, कछुआ आगे निकल गया।",
+            "fontPx": 26,
+            "time": 57.031,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s0c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Sasa zadakhali zopala, kasav pudhe gela.",
+            "fontPx": 27,
+            "time": 51.998,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s0c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Rabbit slept under the tree, tortoise went ahead.",
+            "fontPx": 27,
+            "time": 62.063,
+            "seconds": 2.516
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s0c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s0c3.html",
+        "bbox": {
+          "x": 86,
+          "y": 598.77,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 72.127,
+        "times": [
+          65.417,
+          65.417,
+          65.417,
+          67.095,
+          67.095,
+          72.127,
+          72.127,
+          77.159,
+          77.159
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 7.548,
+        "elements": [
+          {
+            "selector": "#scene-s0c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 72.127,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s0c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 65.417,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s0c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 77.159,
+            "seconds": 2.516
+          },
+          {
+            "selector": "#scene-s0c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 1 · SCENE 4/5",
+            "fontPx": 22,
+            "time": 65.417,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s0c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 4 / 5",
+            "fontPx": 23,
+            "time": 67.095,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s0c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "4 / 30",
+            "fontPx": 24,
+            "time": 65.417,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s0c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "कछुआ अंत के पास पहुँचा, खरगोश जाग गया।",
+            "fontPx": 26,
+            "time": 72.127,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s0c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Kasav shevatajaval pohochala, sasa jaga zala.",
+            "fontPx": 27,
+            "time": 67.095,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s0c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Tortoise reached near the end, rabbit woke up.",
+            "fontPx": 27,
+            "time": 77.159,
+            "seconds": 2.516
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s0c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s0c4.html",
+        "bbox": {
+          "x": 86,
+          "y": 598.77,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 87.223,
+        "times": [
+          80.514,
+          80.514,
+          80.514,
+          80.514,
+          80.514,
+          87.223,
+          87.223,
+          93.933,
+          93.933
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 9.226,
+        "elements": [
+          {
+            "selector": "#scene-s0c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 87.223,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s0c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 80.514,
+            "seconds": 15.935
+          },
+          {
+            "selector": "#scene-s0c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 93.933,
+            "seconds": 2.516
+          },
+          {
+            "selector": "#scene-s0c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 1 · SCENE 5/5",
+            "fontPx": 22,
+            "time": 80.514,
+            "seconds": 15.935
+          },
+          {
+            "selector": "#scene-s0c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 5 / 5",
+            "fontPx": 23,
+            "time": 80.514,
+            "seconds": 15.935
+          },
+          {
+            "selector": "#scene-s0c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "5 / 30",
+            "fontPx": 24,
+            "time": 80.514,
+            "seconds": 15.935
+          },
+          {
+            "selector": "#scene-s0c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "कछुआ जीता! खरगोश सीखा — घमंड नहीं करना चाहिए।",
+            "fontPx": 26,
+            "time": 87.223,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s0c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Kasav jinkla! Sasa shikla — garv karu naye.",
+            "fontPx": 27,
+            "time": 80.514,
+            "seconds": 15.935
+          },
+          {
+            "selector": "#scene-s0c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Tortoise won! Rabbit learnt — never be proud.",
+            "fontPx": 27,
+            "time": 93.933,
+            "seconds": 2.516
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 12 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ",
+        "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s0m.html",
+        "bbox": {
+          "x": 86,
+          "y": 528.25,
+          "width": 69.14,
+          "height": 22
+        },
+        "time": 100.642,
+        "times": [
+          97.287,
+          97.287,
+          97.287,
+          97.287,
+          100.642,
+          100.642,
+          103.997,
+          103.997,
+          103.997,
+          103.997,
+          110.706,
+          110.706
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 15.935,
+        "elements": [
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ",
+            "fontPx": 16,
+            "time": 100.642,
+            "seconds": 15.935
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "sasa · खरगोश · rabbit",
+            "fontPx": 16,
+            "time": 103.997,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "kasav · कछुआ · tortoise",
+            "fontPx": 16,
+            "time": 103.997,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "sharyat · दौड़ · race",
+            "fontPx": 16,
+            "time": 103.997,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "विचारा · Ask & tell",
+            "fontPx": 16,
+            "time": 110.706,
+            "seconds": 5.871
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 97.287,
+            "seconds": 19.29
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Sasa ka zopala? Kasav ka jinkla?",
+            "fontPx": 21,
+            "time": 110.706,
+            "seconds": 5.871
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 1 · MORAL",
+            "fontPx": 22,
+            "time": 97.287,
+            "seconds": 19.29
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Rabbit and Tortoise",
+            "fontPx": 23,
+            "time": 97.287,
+            "seconds": 19.29
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "6 / 30",
+            "fontPx": 24,
+            "time": 97.287,
+            "seconds": 19.29
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "धीरे पर नियमित जीतता है",
+            "fontPx": 26,
+            "time": 100.642,
+            "seconds": 15.935
+          },
+          {
+            "selector": "#scene-s0m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "Slow and steady wins",
+            "fontPx": 26,
+            "time": 103.997,
+            "seconds": 12.58
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s1c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s1c0.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 127.48,
+        "times": [
+          122.448,
+          122.448,
+          122.448,
+          122.448,
+          122.448,
+          127.48,
+          127.48,
+          132.512,
+          132.512
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 7.549,
+        "elements": [
+          {
+            "selector": "#scene-s1c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 127.48,
+            "seconds": 7.549
+          },
+          {
+            "selector": "#scene-s1c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 122.448,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s1c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 132.512,
+            "seconds": 2.517
+          },
+          {
+            "selector": "#scene-s1c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 2 · SCENE 1/5",
+            "fontPx": 22,
+            "time": 122.448,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s1c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 1 / 5",
+            "fontPx": 23,
+            "time": 122.448,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s1c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "7 / 30",
+            "fontPx": 24,
+            "time": 122.448,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s1c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "शेर सो रहा था, चूहा खेल रहा था।",
+            "fontPx": 26,
+            "time": 127.48,
+            "seconds": 7.549
+          },
+          {
+            "selector": "#scene-s1c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Singh zopala hota, undir khelat hota.",
+            "fontPx": 27,
+            "time": 122.448,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s1c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Lion was sleeping, mouse was playing.",
+            "fontPx": 27,
+            "time": 132.512,
+            "seconds": 2.517
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s1c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s1c1.html",
+        "bbox": {
+          "x": 86,
+          "y": 600.84,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 140.899,
+        "times": [
+          135.867,
+          135.867,
+          135.867,
+          135.867,
+          135.867,
+          140.899,
+          140.899,
+          147.608,
+          147.608
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 9.226,
+        "elements": [
+          {
+            "selector": "#scene-s1c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 140.899,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s1c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 135.867,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s1c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 147.608,
+            "seconds": 2.517
+          },
+          {
+            "selector": "#scene-s1c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 2 · SCENE 2/5",
+            "fontPx": 22,
+            "time": 135.867,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s1c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 2 / 5",
+            "fontPx": 23,
+            "time": 135.867,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s1c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "8 / 30",
+            "fontPx": 24,
+            "time": 135.867,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s1c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "चूहा शेर के ऊपर से गया, शेर ने उसे पकड़ लिया।",
+            "fontPx": 26,
+            "time": 140.899,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s1c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Undir sinhachya angavarun gela, sinhane tyala pakadle.",
+            "fontPx": 27,
+            "time": 135.867,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s1c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Mouse ran over the lion, lion caught him.",
+            "fontPx": 27,
+            "time": 147.608,
+            "seconds": 2.517
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s1c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s1c2.html",
+        "bbox": {
+          "x": 86,
+          "y": 598.77,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 155.995,
+        "times": [
+          150.125,
+          150.125,
+          150.125,
+          150.125,
+          150.963,
+          155.995,
+          155.995,
+          161.866,
+          161.866
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 9.226,
+        "elements": [
+          {
+            "selector": "#scene-s1c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 155.995,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s1c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 150.125,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s1c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 161.866,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s1c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 2 · SCENE 3/5",
+            "fontPx": 22,
+            "time": 150.125,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s1c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 3 / 5",
+            "fontPx": 23,
+            "time": 150.125,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s1c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "9 / 30",
+            "fontPx": 24,
+            "time": 150.125,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s1c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "चूहा बोला, मुझे छोड़ दो, मैं कभी काम आऊँगा।",
+            "fontPx": 26,
+            "time": 155.995,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s1c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Undir mhanala, mala sod, mi kadhitari kamala yein.",
+            "fontPx": 27,
+            "time": 150.963,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s1c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Mouse said, let me go, I will help you someday.",
+            "fontPx": 27,
+            "time": 161.866,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s1c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s1c3.html",
+        "bbox": {
+          "x": 86,
+          "y": 572.35,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 169.414,
+        "times": [
+          165.221,
+          165.221,
+          165.221,
+          165.221,
+          166.06,
+          169.414,
+          169.414,
+          173.608,
+          173.608
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 8.387,
+        "elements": [
+          {
+            "selector": "#scene-s1c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 169.414,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s1c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 165.221,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s1c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 173.608,
+            "seconds": 4.193
+          },
+          {
+            "selector": "#scene-s1c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 2 · SCENE 4/5",
+            "fontPx": 22,
+            "time": 165.221,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s1c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 4 / 5",
+            "fontPx": 23,
+            "time": 165.221,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s1c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "10 / 30",
+            "fontPx": 24,
+            "time": 165.221,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s1c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "शेर जाल में फँस गया, वह गरजा।",
+            "fontPx": 26,
+            "time": 169.414,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s1c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Singh jaalyat adakala, to garajala.",
+            "fontPx": 27,
+            "time": 166.06,
+            "seconds": 11.741
+          },
+          {
+            "selector": "#scene-s1c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Lion got trapped in a net, he roared.",
+            "fontPx": 27,
+            "time": 173.608,
+            "seconds": 4.193
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s1c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s1c4.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 182.833,
+        "times": [
+          177.801,
+          177.801,
+          177.801,
+          177.801,
+          178.64,
+          182.833,
+          182.833,
+          187.865,
+          187.865
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 8.387,
+        "elements": [
+          {
+            "selector": "#scene-s1c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 182.833,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s1c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 177.801,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s1c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 187.865,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s1c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 2 · SCENE 5/5",
+            "fontPx": 22,
+            "time": 177.801,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s1c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 5 / 5",
+            "fontPx": 23,
+            "time": 177.801,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s1c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "11 / 30",
+            "fontPx": 24,
+            "time": 177.801,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s1c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "चूहे ने जाल काट दिया, दोनों दोस्त बन गए।",
+            "fontPx": 26,
+            "time": 182.833,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s1c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Undirane jaale todale, doghe mitra zale.",
+            "fontPx": 27,
+            "time": 178.64,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s1c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Mouse cut the net, both became friends.",
+            "fontPx": 27,
+            "time": 187.865,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 12 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ",
+        "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s1m.html",
+        "bbox": {
+          "x": 86,
+          "y": 528.25,
+          "width": 69.14,
+          "height": 22
+        },
+        "time": 196.252,
+        "times": [
+          191.22,
+          191.22,
+          191.22,
+          191.22,
+          196.252,
+          196.252,
+          200.446,
+          200.446,
+          200.446,
+          200.446,
+          207.155,
+          207.155
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 15.097,
+        "elements": [
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ",
+            "fontPx": 16,
+            "time": 196.252,
+            "seconds": 15.097
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "singh · शेर · lion",
+            "fontPx": 16,
+            "time": 200.446,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "undir · चूहा · mouse",
+            "fontPx": 16,
+            "time": 200.446,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "jaale · जाल · net",
+            "fontPx": 16,
+            "time": 200.446,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "विचारा · Ask & tell",
+            "fontPx": 16,
+            "time": 207.155,
+            "seconds": 4.194
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 191.22,
+            "seconds": 20.129
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Undirane kay kele?",
+            "fontPx": 21,
+            "time": 207.155,
+            "seconds": 4.194
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 2 · MORAL",
+            "fontPx": 22,
+            "time": 191.22,
+            "seconds": 20.129
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Lion and Mouse",
+            "fontPx": 23,
+            "time": 191.22,
+            "seconds": 20.129
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "12 / 30",
+            "fontPx": 24,
+            "time": 191.22,
+            "seconds": 20.129
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "छोटा दोस्त भी बड़ी मदद कर सकता है",
+            "fontPx": 26,
+            "time": 196.252,
+            "seconds": 15.097
+          },
+          {
+            "selector": "#scene-s1m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "Even a small friend can help a lot",
+            "fontPx": 26,
+            "time": 200.446,
+            "seconds": 10.903
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s2c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s2c0.html",
+        "bbox": {
+          "x": 86,
+          "y": 598.78,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 222.251,
+        "times": [
+          216.381,
+          216.381,
+          216.381,
+          216.381,
+          217.219,
+          222.251,
+          222.251,
+          228.122,
+          228.122
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 9.226,
+        "elements": [
+          {
+            "selector": "#scene-s2c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 222.251,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s2c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 216.381,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s2c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 228.122,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s2c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 3 · SCENE 1/5",
+            "fontPx": 22,
+            "time": 216.381,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s2c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 1 / 5",
+            "fontPx": 23,
+            "time": 216.381,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s2c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "13 / 30",
+            "fontPx": 24,
+            "time": 216.381,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s2c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "कौवे को बहुत प्यास लगी, वह पानी ढूँढते उड़ रहा था।",
+            "fontPx": 26,
+            "time": 222.251,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s2c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Kavlyala khup tahan lagli, to pani shodhat udat hota.",
+            "fontPx": 27,
+            "time": 217.219,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s2c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Crow was very thirsty, he was flying looking for water.",
+            "fontPx": 27,
+            "time": 228.122,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s2c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s2c1.html",
+        "bbox": {
+          "x": 86,
+          "y": 598.77,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 237.348,
+        "times": [
+          231.477,
+          231.477,
+          231.477,
+          231.477,
+          232.316,
+          237.348,
+          237.348,
+          242.38,
+          242.38
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 8.387,
+        "elements": [
+          {
+            "selector": "#scene-s2c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 237.348,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s2c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 231.477,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s2c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 242.38,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s2c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 3 · SCENE 2/5",
+            "fontPx": 22,
+            "time": 231.477,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s2c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 2 / 5",
+            "fontPx": 23,
+            "time": 231.477,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s2c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "14 / 30",
+            "fontPx": 24,
+            "time": 231.477,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s2c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "उसे एक घड़ा मिला, उसमें थोड़ा पानी था।",
+            "fontPx": 26,
+            "time": 237.348,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s2c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Tyala ek math sapadla, tyat thode pani hote.",
+            "fontPx": 27,
+            "time": 232.316,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s2c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "He found a pot, it had a little water.",
+            "fontPx": 27,
+            "time": 242.38,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s2c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s2c2.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 249.928,
+        "times": [
+          245.735,
+          245.735,
+          245.735,
+          245.735,
+          246.573,
+          249.928,
+          249.928,
+          253.283,
+          253.283
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 6.71,
+        "elements": [
+          {
+            "selector": "#scene-s2c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 249.928,
+            "seconds": 6.71
+          },
+          {
+            "selector": "#scene-s2c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 245.735,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s2c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 253.283,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s2c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 3 · SCENE 3/5",
+            "fontPx": 22,
+            "time": 245.735,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s2c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 3 / 5",
+            "fontPx": 23,
+            "time": 245.735,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s2c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "15 / 30",
+            "fontPx": 24,
+            "time": 245.735,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s2c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "कौवे ने एक एक पत्थर डाला।",
+            "fontPx": 26,
+            "time": 249.928,
+            "seconds": 6.71
+          },
+          {
+            "selector": "#scene-s2c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Kavlyane ek ek dagad takala.",
+            "fontPx": 27,
+            "time": 246.573,
+            "seconds": 10.065
+          },
+          {
+            "selector": "#scene-s2c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Crow dropped one pebble at a time.",
+            "fontPx": 27,
+            "time": 253.283,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s2c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s2c3.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 261.67,
+        "times": [
+          256.637,
+          256.637,
+          256.637,
+          256.637,
+          257.476,
+          261.67,
+          261.67,
+          265.863,
+          265.863
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 7.548,
+        "elements": [
+          {
+            "selector": "#scene-s2c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 261.67,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s2c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 256.637,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s2c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 265.863,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s2c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 3 · SCENE 4/5",
+            "fontPx": 22,
+            "time": 256.637,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s2c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 4 / 5",
+            "fontPx": 23,
+            "time": 256.637,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s2c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "16 / 30",
+            "fontPx": 24,
+            "time": 256.637,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s2c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "पानी ऊपर आया, कौवे ने पानी पिया।",
+            "fontPx": 26,
+            "time": 261.67,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s2c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Pani var aale, kavlyane pani pile.",
+            "fontPx": 27,
+            "time": 257.476,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s2c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Water rose up, crow drank the water.",
+            "fontPx": 27,
+            "time": 265.863,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s2c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s2c4.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 273.411,
+        "times": [
+          269.218,
+          269.218,
+          269.218,
+          270.056,
+          270.056,
+          273.411,
+          273.411,
+          276.766,
+          276.766
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 6.71,
+        "elements": [
+          {
+            "selector": "#scene-s2c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 273.411,
+            "seconds": 6.71
+          },
+          {
+            "selector": "#scene-s2c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 269.218,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s2c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 276.766,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s2c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 3 · SCENE 5/5",
+            "fontPx": 22,
+            "time": 269.218,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s2c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 5 / 5",
+            "fontPx": 23,
+            "time": 270.056,
+            "seconds": 10.065
+          },
+          {
+            "selector": "#scene-s2c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "17 / 30",
+            "fontPx": 24,
+            "time": 269.218,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s2c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "कौवा खुशी से उड़ गया।",
+            "fontPx": 26,
+            "time": 273.411,
+            "seconds": 6.71
+          },
+          {
+            "selector": "#scene-s2c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Kavla anandane udala.",
+            "fontPx": 27,
+            "time": 270.056,
+            "seconds": 10.065
+          },
+          {
+            "selector": "#scene-s2c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Crow flew away happily.",
+            "fontPx": 27,
+            "time": 276.766,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 12 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ",
+        "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s2m.html",
+        "bbox": {
+          "x": 86,
+          "y": 528.97,
+          "width": 69.14,
+          "height": 22
+        },
+        "time": 283.475,
+        "times": [
+          280.121,
+          280.121,
+          280.121,
+          280.121,
+          283.475,
+          283.475,
+          287.669,
+          287.669,
+          287.669,
+          287.669,
+          294.378,
+          294.378
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 15.936,
+        "elements": [
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ",
+            "fontPx": 16,
+            "time": 283.475,
+            "seconds": 15.936
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "kavla · कौवा · crow",
+            "fontPx": 16,
+            "time": 287.669,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "tahan · प्यास · thirst",
+            "fontPx": 16,
+            "time": 287.669,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "dagad · पत्थर · stone",
+            "fontPx": 16,
+            "time": 287.669,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "विचारा · Ask & tell",
+            "fontPx": 16,
+            "time": 294.378,
+            "seconds": 5.033
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 280.121,
+            "seconds": 19.29
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Pani var kase aale?",
+            "fontPx": 21,
+            "time": 294.378,
+            "seconds": 5.033
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 3 · MORAL",
+            "fontPx": 22,
+            "time": 280.121,
+            "seconds": 19.29
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Thirsty Crow",
+            "fontPx": 23,
+            "time": 280.121,
+            "seconds": 19.29
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "18 / 30",
+            "fontPx": 24,
+            "time": 280.121,
+            "seconds": 19.29
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "चतुराई से समस्या सुलझती है",
+            "fontPx": 26,
+            "time": 283.475,
+            "seconds": 15.936
+          },
+          {
+            "selector": "#scene-s2m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "Cleverness solves the problem",
+            "fontPx": 26,
+            "time": 287.669,
+            "seconds": 11.742
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s3c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s3c0.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 308.636,
+        "times": [
+          303.604,
+          303.604,
+          303.604,
+          304.442,
+          304.442,
+          308.636,
+          308.636,
+          311.991,
+          311.991
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 7.548,
+        "elements": [
+          {
+            "selector": "#scene-s3c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 308.636,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s3c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 303.604,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s3c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 311.991,
+            "seconds": 4.193
+          },
+          {
+            "selector": "#scene-s3c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 4 · SCENE 1/5",
+            "fontPx": 22,
+            "time": 303.604,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s3c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 1 / 5",
+            "fontPx": 23,
+            "time": 304.442,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s3c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "19 / 30",
+            "fontPx": 24,
+            "time": 303.604,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s3c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "भूखा लोमड़ी अंगूर देख रहा था।",
+            "fontPx": 26,
+            "time": 308.636,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s3c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Bhukela kolha draksha baghat hota.",
+            "fontPx": 27,
+            "time": 304.442,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s3c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Hungry fox was looking at grapes.",
+            "fontPx": 27,
+            "time": 311.991,
+            "seconds": 4.193
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s3c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s3c1.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 321.216,
+        "times": [
+          316.184,
+          316.184,
+          316.184,
+          316.184,
+          317.023,
+          321.216,
+          321.216,
+          325.41,
+          325.41
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 8.387,
+        "elements": [
+          {
+            "selector": "#scene-s3c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 321.216,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s3c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 316.184,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s3c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 325.41,
+            "seconds": 4.193
+          },
+          {
+            "selector": "#scene-s3c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 4 · SCENE 2/5",
+            "fontPx": 22,
+            "time": 316.184,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s3c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 2 / 5",
+            "fontPx": 23,
+            "time": 316.184,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s3c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "20 / 30",
+            "fontPx": 24,
+            "time": 316.184,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s3c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "उसने छलांग लगाई, पर अंगूर नहीं मिले।",
+            "fontPx": 26,
+            "time": 321.216,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s3c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Tyane udi marli, pan draksha milali nahit.",
+            "fontPx": 27,
+            "time": 317.023,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s3c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "He jumped, but grapes did not come.",
+            "fontPx": 27,
+            "time": 325.41,
+            "seconds": 4.193
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s3c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s3c2.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.32,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 333.796,
+        "times": [
+          329.603,
+          329.603,
+          329.603,
+          329.603,
+          330.442,
+          333.796,
+          333.796,
+          337.99,
+          337.99
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 7.549,
+        "elements": [
+          {
+            "selector": "#scene-s3c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 333.796,
+            "seconds": 7.549
+          },
+          {
+            "selector": "#scene-s3c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 329.603,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s3c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 337.99,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s3c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 4 · SCENE 3/5",
+            "fontPx": 22,
+            "time": 329.603,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s3c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 3 / 5",
+            "fontPx": 23,
+            "time": 329.603,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s3c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "21 / 30",
+            "fontPx": 24,
+            "time": 329.603,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s3c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "उसने फिर कोशिश की, वह थक गया।",
+            "fontPx": 26,
+            "time": 333.796,
+            "seconds": 7.549
+          },
+          {
+            "selector": "#scene-s3c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Tyane parat prayatna kela, to thakala.",
+            "fontPx": 27,
+            "time": 330.442,
+            "seconds": 10.903
+          },
+          {
+            "selector": "#scene-s3c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "He tried again, he got tired.",
+            "fontPx": 27,
+            "time": 337.99,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s3c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s3c3.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 346.377,
+        "times": [
+          341.345,
+          341.345,
+          341.345,
+          342.183,
+          342.183,
+          346.377,
+          346.377,
+          350.57,
+          350.57
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 7.548,
+        "elements": [
+          {
+            "selector": "#scene-s3c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 346.377,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s3c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 341.345,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s3c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 350.57,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s3c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 4 · SCENE 4/5",
+            "fontPx": 22,
+            "time": 341.345,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s3c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 4 / 5",
+            "fontPx": 23,
+            "time": 342.183,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s3c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "22 / 30",
+            "fontPx": 24,
+            "time": 341.345,
+            "seconds": 12.58
+          },
+          {
+            "selector": "#scene-s3c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "लोमड़ी बोला, अंगूर खट्टे हैं।",
+            "fontPx": 26,
+            "time": 346.377,
+            "seconds": 7.548
+          },
+          {
+            "selector": "#scene-s3c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Kolha mhanala, draksha aambat aahet.",
+            "fontPx": 27,
+            "time": 342.183,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s3c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Fox said, grapes are sour.",
+            "fontPx": 27,
+            "time": 350.57,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s3c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s3c4.html",
+        "bbox": {
+          "x": 86,
+          "y": 598.77,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 359.796,
+        "times": [
+          353.925,
+          353.925,
+          353.925,
+          353.925,
+          354.764,
+          359.796,
+          359.796,
+          363.989,
+          363.989
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 8.387,
+        "elements": [
+          {
+            "selector": "#scene-s3c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 359.796,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s3c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 353.925,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s3c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 363.989,
+            "seconds": 4.194
+          },
+          {
+            "selector": "#scene-s3c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 4 · SCENE 5/5",
+            "fontPx": 22,
+            "time": 353.925,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s3c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 5 / 5",
+            "fontPx": 23,
+            "time": 353.925,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s3c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "23 / 30",
+            "fontPx": 24,
+            "time": 353.925,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s3c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "लोमड़ी दूसरा फल ढूँढने गया, खुश हो गया।",
+            "fontPx": 26,
+            "time": 359.796,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s3c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Kolha dusare fal shodhayla gela, anandi zala.",
+            "fontPx": 27,
+            "time": 354.764,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s3c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Fox went to find another fruit, he became happy.",
+            "fontPx": 27,
+            "time": 363.989,
+            "seconds": 4.194
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 12 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ",
+        "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s3m.html",
+        "bbox": {
+          "x": 86,
+          "y": 528.25,
+          "width": 69.14,
+          "height": 22
+        },
+        "time": 372.376,
+        "times": [
+          368.182,
+          368.182,
+          368.182,
+          368.182,
+          372.376,
+          372.376,
+          376.569,
+          376.569,
+          376.569,
+          376.569,
+          384.117,
+          384.117
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 16.774,
+        "elements": [
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ",
+            "fontPx": 16,
+            "time": 372.376,
+            "seconds": 16.774
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "kolha · लोमड़ी · fox",
+            "fontPx": 16,
+            "time": 376.569,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "draksha · अंगूर · grapes",
+            "fontPx": 16,
+            "time": 376.569,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "aambat · खट्टा · sour",
+            "fontPx": 16,
+            "time": 376.569,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "विचारा · Ask & tell",
+            "fontPx": 16,
+            "time": 384.117,
+            "seconds": 5.033
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 368.182,
+            "seconds": 20.968
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Kolha kharach aambat mhanala ka?",
+            "fontPx": 21,
+            "time": 384.117,
+            "seconds": 5.033
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 4 · MORAL",
+            "fontPx": 22,
+            "time": 368.182,
+            "seconds": 20.968
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Fox and Grapes",
+            "fontPx": 23,
+            "time": 368.182,
+            "seconds": 20.968
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "24 / 30",
+            "fontPx": 24,
+            "time": 368.182,
+            "seconds": 20.968
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "जो नहीं मिलता उसे बुरा नहीं कहना चाहिए",
+            "fontPx": 26,
+            "time": 372.376,
+            "seconds": 16.774
+          },
+          {
+            "selector": "#scene-s3m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "Do not call bad what you cannot get",
+            "fontPx": 26,
+            "time": 376.569,
+            "seconds": 12.581
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s4c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s4c0.html",
+        "bbox": {
+          "x": 86,
+          "y": 598.77,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 400.052,
+        "times": [
+          394.182,
+          394.182,
+          394.182,
+          394.182,
+          395.02,
+          400.052,
+          400.052,
+          405.085,
+          405.085
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 9.226,
+        "elements": [
+          {
+            "selector": "#scene-s4c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 400.052,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s4c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 394.182,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s4c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 405.085,
+            "seconds": 4.193
+          },
+          {
+            "selector": "#scene-s4c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 5 · SCENE 1/5",
+            "fontPx": 22,
+            "time": 394.182,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s4c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 1 / 5",
+            "fontPx": 23,
+            "time": 394.182,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s4c0 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "25 / 30",
+            "fontPx": 24,
+            "time": 394.182,
+            "seconds": 15.096
+          },
+          {
+            "selector": "#scene-s4c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "टोपीवाला पेड़ के नीचे सोया, टोपियाँ बगल में थीं।",
+            "fontPx": 26,
+            "time": 400.052,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s4c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Topiwala zadakhali zopala, topya bajula hotya.",
+            "fontPx": 27,
+            "time": 395.02,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s4c0 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Cap seller slept under the tree, caps were beside him.",
+            "fontPx": 27,
+            "time": 405.085,
+            "seconds": 4.193
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s4c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s4c1.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 414.31,
+        "times": [
+          409.278,
+          409.278,
+          409.278,
+          409.278,
+          410.117,
+          414.31,
+          414.31,
+          418.504,
+          418.504
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 7.549,
+        "elements": [
+          {
+            "selector": "#scene-s4c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 414.31,
+            "seconds": 7.549
+          },
+          {
+            "selector": "#scene-s4c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 409.278,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s4c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 418.504,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s4c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 5 · SCENE 2/5",
+            "fontPx": 22,
+            "time": 409.278,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s4c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 2 / 5",
+            "fontPx": 23,
+            "time": 409.278,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s4c1 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "26 / 30",
+            "fontPx": 24,
+            "time": 409.278,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s4c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "बंदरों ने टोपियाँ पहन लीं, शरारत से।",
+            "fontPx": 26,
+            "time": 414.31,
+            "seconds": 7.549
+          },
+          {
+            "selector": "#scene-s4c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Makadanni topya ghatalya, khodkarpane.",
+            "fontPx": 27,
+            "time": 410.117,
+            "seconds": 11.742
+          },
+          {
+            "selector": "#scene-s4c1 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Monkeys wore the caps, mischievously.",
+            "fontPx": 27,
+            "time": 418.504,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s4c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s4c2.html",
+        "bbox": {
+          "x": 86,
+          "y": 563.14,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 427.729,
+        "times": [
+          421.858,
+          421.858,
+          421.858,
+          422.697,
+          422.697,
+          427.729,
+          427.729,
+          432.761,
+          432.761
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 8.387,
+        "elements": [
+          {
+            "selector": "#scene-s4c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 427.729,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s4c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 421.858,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s4c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 432.761,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s4c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 5 · SCENE 3/5",
+            "fontPx": 22,
+            "time": 421.858,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s4c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 3 / 5",
+            "fontPx": 23,
+            "time": 422.697,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s4c2 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "27 / 30",
+            "fontPx": 24,
+            "time": 421.858,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s4c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "टोपीवाला उठा, बंदरों को देखकर चिल्लाया।",
+            "fontPx": 26,
+            "time": 427.729,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s4c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Topiwala uthala, makadanna baghun oradla.",
+            "fontPx": 27,
+            "time": 422.697,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s4c2 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Seller woke up, seeing monkeys he shouted.",
+            "fontPx": 27,
+            "time": 432.761,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s4c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s4c3.html",
+        "bbox": {
+          "x": 86,
+          "y": 601.87,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 441.987,
+        "times": [
+          436.116,
+          436.116,
+          436.116,
+          436.116,
+          436.955,
+          441.987,
+          441.987,
+          447.858,
+          447.858
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 9.226,
+        "elements": [
+          {
+            "selector": "#scene-s4c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 441.987,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s4c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 436.116,
+            "seconds": 15.097
+          },
+          {
+            "selector": "#scene-s4c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 447.858,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s4c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 5 · SCENE 4/5",
+            "fontPx": 22,
+            "time": 436.116,
+            "seconds": 15.097
+          },
+          {
+            "selector": "#scene-s4c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 4 / 5",
+            "fontPx": 23,
+            "time": 436.116,
+            "seconds": 15.097
+          },
+          {
+            "selector": "#scene-s4c3 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "28 / 30",
+            "fontPx": 24,
+            "time": 436.116,
+            "seconds": 15.097
+          },
+          {
+            "selector": "#scene-s4c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "उसने अपनी टोपी नीचे फेंकी, बंदरों ने भी फेंक दीं।",
+            "fontPx": 26,
+            "time": 441.987,
+            "seconds": 9.226
+          },
+          {
+            "selector": "#scene-s4c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Tyane swatachi topi khali fekli, makadanni pan fekalya.",
+            "fontPx": 27,
+            "time": 436.955,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s4c3 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "He threw his own cap down, monkeys threw theirs too.",
+            "fontPx": 27,
+            "time": 447.858,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-s4c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s4c4.html",
+        "bbox": {
+          "x": 86,
+          "y": 598.79,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 457.083,
+        "times": [
+          451.212,
+          451.212,
+          451.212,
+          452.051,
+          452.051,
+          457.083,
+          457.083,
+          462.115,
+          462.115
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 8.387,
+        "elements": [
+          {
+            "selector": "#scene-s4c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 457.083,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s4c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 451.212,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s4c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "English meaning",
+            "fontPx": 17,
+            "time": 462.115,
+            "seconds": 3.355
+          },
+          {
+            "selector": "#scene-s4c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 5 · SCENE 5/5",
+            "fontPx": 22,
+            "time": 451.212,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s4c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दृश्य 5 / 5",
+            "fontPx": 23,
+            "time": 452.051,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s4c4 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "29 / 30",
+            "fontPx": 24,
+            "time": 451.212,
+            "seconds": 14.258
+          },
+          {
+            "selector": "#scene-s4c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "टोपीवाला टोपियाँ लेकर चला गया, बंदर हँसे।",
+            "fontPx": 26,
+            "time": 457.083,
+            "seconds": 8.387
+          },
+          {
+            "selector": "#scene-s4c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Topiwala topya gheun nighala, makade hasli.",
+            "fontPx": 27,
+            "time": 452.051,
+            "seconds": 13.419
+          },
+          {
+            "selector": "#scene-s4c4 > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Seller left with his caps, monkeys laughed.",
+            "fontPx": 27,
+            "time": 462.115,
+            "seconds": 3.355
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 12 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ",
+        "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/s4m.html",
+        "bbox": {
+          "x": 86,
+          "y": 528.25,
+          "width": 69.14,
+          "height": 22
+        },
+        "time": 469.663,
+        "times": [
+          465.47,
+          465.47,
+          465.47,
+          466.309,
+          469.663,
+          469.663,
+          473.018,
+          473.018,
+          473.018,
+          473.018,
+          480.566,
+          480.566
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 15.936,
+        "elements": [
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ",
+            "fontPx": 16,
+            "time": 469.663,
+            "seconds": 15.936
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "makad · बंदर · monkey",
+            "fontPx": 16,
+            "time": 473.018,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "topi · टोपी · cap",
+            "fontPx": 16,
+            "time": 473.018,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "topiwala · टोपीवाला · cap seller",
+            "fontPx": 16,
+            "time": 473.018,
+            "seconds": 12.581
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "विचारा · Ask & tell",
+            "fontPx": 16,
+            "time": 480.566,
+            "seconds": 5.033
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 465.47,
+            "seconds": 20.129
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Topiwala ne kay kele?",
+            "fontPx": 21,
+            "time": 480.566,
+            "seconds": 5.033
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "गोष्ट 5 · MORAL",
+            "fontPx": 22,
+            "time": 465.47,
+            "seconds": 20.129
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Monkey and Cap Seller",
+            "fontPx": 23,
+            "time": 466.309,
+            "seconds": 19.29
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "30 / 30",
+            "fontPx": 24,
+            "time": 465.47,
+            "seconds": 20.129
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "चतुराई से मुश्किल सुलझती है",
+            "fontPx": 26,
+            "time": 469.663,
+            "seconds": 15.936
+          },
+          {
+            "selector": "#scene-s4m > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "Cleverness solves trouble",
+            "fontPx": 26,
+            "time": 473.018,
+            "seconds": 12.581
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"गोष्ट 5 · Monkey and Cap Seller\" at 17 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "गोष्ट 5 · Monkey and Cap Seller",
+        "selector": "div.rgrid > div:nth-of-type(5) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/blocks/recap.html",
+        "bbox": {
+          "x": 1516.7,
+          "y": 334.21,
+          "width": 307.38,
+          "height": 22.53
+        },
+        "time": 486.437,
+        "times": [
+          486.437,
+          486.437,
+          486.437,
+          486.437,
+          486.437
+        ],
+        "fontPx": 16.66,
+        "floorPx": 28,
+        "seconds": 8.387,
+        "elements": [
+          {
+            "selector": "div.rgrid > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "गोष्ट 5 · Monkey and Cap Seller",
+            "fontPx": 16.66,
+            "time": 486.437,
+            "seconds": 8.387
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "गोष्ट 4 · Fox and Grapes",
+            "fontPx": 16.95,
+            "time": 486.437,
+            "seconds": 8.387
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "गोष्ट 1 · Rabbit and Tortoise",
+            "fontPx": 17,
+            "time": 486.437,
+            "seconds": 8.387
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "गोष्ट 2 · Lion and Mouse",
+            "fontPx": 17,
+            "time": 486.437,
+            "seconds": 8.387
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "गोष्ट 3 · Thirsty Crow",
+            "fontPx": 17,
+            "time": 486.437,
+            "seconds": 8.387
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.8389999999999986,
+    "samples": 496
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "4beaac80-a4ed-4d34-9350-896270e52b13",
+    "revision": "2d4f84a9-931c-47c8-a35b-d32ba51a1c4c",
+    "report": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\goshti\\hf\\.hyperframes\\artifacts\\checks\\4beaac80-a4ed-4d34-9350-896270e52b13.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.10.34",
+    "latestVersion": "0.10.34",
+    "updateAvailable": false,
+    "checkedAt": "2026-12-11T14:29:13.222Z",
+    "skillsOutdated": 6,
+    "skillsMissing": 0
+  }
+}

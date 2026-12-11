@@ -1,0 +1,100 @@
+name: Render picture books
+
+# Each film is rendered as parallel segments (see tools/segment.py):
+# one 60-100s segment per poem / per story, then lossless concat + mux
+# with the book's audio/mix.wav. Whole-film renders exceed the 6h job
+# cap on free runners; segments finish in ~30-70 min each.
+
+on:
+  workflow_dispatch:
+    inputs:
+      book:
+        description: Book to render
+        required: true
+        type: choice
+        options:
+          - goshti
+          - kavita
+
+permissions:
+  contents: read
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.segs.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: segs
+        run: |
+          python3 tools/segment.py segments "${{ inputs.book }}" > segments.json
+          cat segments.json
+          echo "matrix=$(jq -c '{include: .}' segments.json)" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix: ${{ fromJSON(needs.prep.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install HyperFrames + browser system deps
+        run: |
+          npm i -g hyperframes@0.10.34
+          pip install playwright
+          playwright install --with-deps chromium
+          hyperframes browser ensure
+      - name: Build segment project
+        run: python3 tools/segment.py make "${{ matrix.dir }}" "${{ matrix.id }}" "work/${{ matrix.id }}"
+      - name: Render segment
+        env:
+          PRODUCER_MAX_WORKERS: "2"
+          PRODUCER_EXPERIMENTAL_FAST_CAPTURE: "true"
+        run: hyperframes render "work/${{ matrix.id }}/hf" -o "work/${{ matrix.id }}/${{ matrix.id }}.mp4" -f 24 -q looks
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.id }}
+          path: work/${{ matrix.id }}/${{ matrix.id }}.mp4
+          retention-days: 7
+
+  concat:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-${{ inputs.book }}-*
+          path: segs
+          merge-multiple: true
+      - name: Concat segments and mux audio
+        run: |
+          python3 tools/segment.py concat-list "${{ inputs.book }}" segs > concat.txt
+          cat concat.txt
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c copy joined.mp4
+          SID=$(python3 -c "import json; print(json.load(open('${{ inputs.book }}/plan.json'))['sid'])")
+          ffmpeg -y -i joined.mp4 -i "${{ inputs.book }}/audio/mix.wav" -c:v copy -c:a aac -b:a 192k -shortest "$SID.mp4"
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height "$SID.mp4"
+          echo "SID=$SID" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-${{ inputs.book }}
+          path: ${{ env.SID }}.mp4
+          retention-days: 90

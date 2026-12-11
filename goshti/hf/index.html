@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<style>
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'NotoDeva'; src:url('assets/fonts/NotoSansDevanagari-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Bold.ttf'); font-weight:700; }
+:root { --cream:#FFF8EC; --ink:#2D1B15; --muted:#7A655B; --terra:#C4552D;
+  --terra-soft:#F8E2D8; --leaf:#3F7A4E; --leaf-soft:#E8F2E6; --mari:#E8A317;
+  --mari-soft:#FCEBC8; --line:#EADBC3; }
+* { box-sizing:border-box; }
+html,body { margin:0; width:1920px; height:1080px; overflow:hidden; }
+body { font-family:'Mukta',sans-serif; color:var(--ink); background:var(--cream); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden;
+  background:radial-gradient(1100px 720px at 16% 10%, #FFFDF8 0%, rgba(255,253,248,0) 62%),
+             linear-gradient(135deg,#FFF8EC 0%,#FDF1DE 100%); }
+#root:before { content:''; position:absolute; inset:0; pointer-events:none; opacity:.30;
+  background-image:radial-gradient(#D9C3A3 .55px, transparent .65px);
+  background-size:22px 22px; mix-blend-mode:multiply; }
+.rail { position:absolute; left:0; right:0; top:0; height:8px; background:#F1E2C9; z-index:9; }
+.rail .fill { height:100%; width:0; background:var(--accent,#C4552D);
+  border-radius:0 8px 8px 0; }
+header { position:absolute; top:10px; left:64px; right:64px; height:92px;
+  display:flex; align-items:center; justify-content:space-between; z-index:8; }
+.brand { display:flex; align-items:center; gap:16px; font-size:34px; font-weight:700; }
+.brand .mark { width:58px; height:58px; border-radius:50%; background:var(--terra);
+  color:#fff; display:grid; place-items:center; font-size:31px; line-height:1;
+  box-shadow:0 8px 20px rgba(196,85,45,.25); }
+.brand small { display:block; font-family:'NotoSans'; font-size:17px; font-weight:700;
+  letter-spacing:3px; color:var(--muted); text-transform:uppercase; margin-top:3px; }
+.counter { display:flex; align-items:center; gap:18px; }
+.catpill { padding:10px 22px; border-radius:999px; background:var(--accent-soft,#F8E2D8);
+  color:var(--accent,#C4552D); font-size:22px; font-weight:700; letter-spacing:1px; }
+.count { font-family:'NotoSans'; font-weight:700; font-size:24px; color:var(--muted); }
+main { position:absolute; top:122px; left:64px; right:64px; bottom:92px;
+  display:grid; grid-template-columns:800px 1fr; gap:54px; }
+.left { display:flex; flex-direction:column; justify-content:center; min-width:0; }
+.letter-stage { position:relative; height:334px; display:flex; align-items:center;
+  justify-content:center; }
+.halo { position:absolute; width:326px; height:326px; border-radius:50%;
+  z-index:0; pointer-events:none;
+  background:radial-gradient(circle, var(--accent-soft,#F8E2D8) 0%,
+             rgba(255,255,255,0) 70%); }
+#letter { position:relative; z-index:2; font-size:300px; font-weight:700;
+  line-height:.9; color:var(--accent,#C4552D); }
+#letter.long { font-size:245px; letter-spacing:-6px; }
+.translit { position:relative; z-index:2; text-align:center;
+  font-family:'NotoSans'; font-size:23px; font-weight:700;
+  letter-spacing:4px; text-transform:uppercase; color:var(--muted); margin-top:4px; }
+.word { text-align:center; font-size:70px; font-weight:700; line-height:1.08;
+  margin-top:8px; }
+.trilingual { display:flex; justify-content:center; align-items:center; gap:16px;
+  margin-top:4px; font-size:30px; font-weight:600; color:var(--muted); }
+.trilingual .hi { font-family:'NotoDeva'; }
+.trilingual .dot { color:#CDB79E; }
+.formula { align-self:center; margin-top:14px; background:var(--leaf-soft);
+  color:var(--leaf); padding:8px 24px; border-radius:999px; font-size:28px;
+  font-weight:700; }
+.note { margin-top:12px; background:var(--mari-soft); color:#6B4308;
+  padding:10px 20px; border-radius:16px; font-size:22px; line-height:1.35; }
+.example { margin-top:18px; background:#fff; border:2px solid var(--line);
+  border-radius:22px; padding:18px 24px; box-shadow:0 12px 30px rgba(45,27,21,.06); }
+.example .label { font-family:'NotoSans'; font-size:17px; font-weight:700;
+  letter-spacing:2.5px; text-transform:uppercase; color:var(--accent,#C4552D); }
+.example .mr { font-size:34px; font-weight:700; line-height:1.35; margin-top:6px; }
+.example .en { font-family:'NotoSans'; font-size:23px; color:var(--muted);
+  line-height:1.35; margin-top:4px; }
+.right { display:flex; flex-direction:column; justify-content:center; min-width:0; }
+.photo { position:relative; margin:0; height:604px; border-radius:32px; overflow:hidden;
+  border:10px solid #fff; background:#fff;
+  box-shadow:0 30px 70px rgba(45,27,21,.16); }
+.photo img { width:100%; height:100%; object-fit:cover; transform-origin:center center; }
+.photo .cap { position:absolute; left:0; right:0; bottom:0; padding:16px 24px;
+  display:flex; align-items:baseline; justify-content:space-between; gap:12px;
+  background:linear-gradient(transparent, rgba(45,27,21,.78)); color:#fff; }
+.photo .cap span:first-child { font-size:32px; font-weight:700; }
+.photo .cap .cap-sub { font-size:23px; font-weight:600; opacity:.92; }
+.discovery { margin-top:18px; background:var(--mari-soft); color:#6B4308;
+  border-radius:20px; padding:14px 22px; font-size:26px; font-weight:700;
+  line-height:1.35; }
+.discovery .q { display:inline-block; background:var(--mari); color:#fff;
+  border-radius:999px; padding:4px 14px; font-size:17px; font-weight:700;
+  letter-spacing:2px; text-transform:uppercase; margin-right:12px;
+  font-family:'NotoSans'; vertical-align:2px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="goshti_full" data-start="0"
+     data-duration="502.372" data-fps="24"
+     data-width="1920" data-height="1080" data-no-timeline>
+  <div id="scene-intro" data-composition-id="intro" data-composition-src="compositions/blocks/intro.html" data-start="0" data-duration="8" data-track-index="0"></div>
+  <div id="scene-contents" data-composition-id="contents" data-composition-src="compositions/blocks/contents.html" data-start="8" data-duration="8" data-track-index="0"></div>
+  <div id="scene-section-s0" data-composition-id="section-s0" data-composition-src="compositions/blocks/section-s0.html" data-start="16" data-duration="4.5" data-track-index="0"></div>
+  <div id="scene-s0c0" data-composition-id="s0c0" data-composition-src="compositions/cards/s0c0.html" data-start="20.5" data-duration="12.67" data-track-index="0"></div>
+  <div id="scene-s0c1" data-composition-id="s0c1" data-composition-src="compositions/cards/s0c1.html" data-start="33.17" data-duration="17.782" data-track-index="0"></div>
+  <div id="scene-s0c2" data-composition-id="s0c2" data-composition-src="compositions/cards/s0c2.html" data-start="50.952" data-duration="14.422" data-track-index="0"></div>
+  <div id="scene-s0c3" data-composition-id="s0c3" data-composition-src="compositions/cards/s0c3.html" data-start="65.374" data-duration="14.134" data-track-index="0"></div>
+  <div id="scene-s0c4" data-composition-id="s0c4" data-composition-src="compositions/cards/s0c4.html" data-start="79.508" data-duration="16.486" data-track-index="0"></div>
+  <div id="scene-s0m" data-composition-id="s0m" data-composition-src="compositions/cards/s0m.html" data-start="95.994" data-duration="20.97" data-track-index="0"></div>
+  <div id="scene-section-s1" data-composition-id="section-s1" data-composition-src="compositions/blocks/section-s1.html" data-start="116.964" data-duration="4.5" data-track-index="0"></div>
+  <div id="scene-s1c0" data-composition-id="s1c0" data-composition-src="compositions/cards/s1c0.html" data-start="121.464" data-duration="12.886" data-track-index="0"></div>
+  <div id="scene-s1c1" data-composition-id="s1c1" data-composition-src="compositions/cards/s1c1.html" data-start="134.35" data-duration="15.118" data-track-index="0"></div>
+  <div id="scene-s1c2" data-composition-id="s1c2" data-composition-src="compositions/cards/s1c2.html" data-start="149.468" data-duration="15.19" data-track-index="0"></div>
+  <div id="scene-s1c3" data-composition-id="s1c3" data-composition-src="compositions/cards/s1c3.html" data-start="164.658" data-duration="12.406" data-track-index="0"></div>
+  <div id="scene-s1c4" data-composition-id="s1c4" data-composition-src="compositions/cards/s1c4.html" data-start="177.064" data-duration="13.678" data-track-index="0"></div>
+  <div id="scene-s1m" data-composition-id="s1m" data-composition-src="compositions/cards/s1m.html" data-start="190.742" data-duration="20.514" data-track-index="0"></div>
+  <div id="scene-section-s2" data-composition-id="section-s2" data-composition-src="compositions/blocks/section-s2.html" data-start="211.256" data-duration="4.5" data-track-index="0"></div>
+  <div id="scene-s2c0" data-composition-id="s2c0" data-composition-src="compositions/cards/s2c0.html" data-start="215.756" data-duration="15.406" data-track-index="0"></div>
+  <div id="scene-s2c1" data-composition-id="s2c1" data-composition-src="compositions/cards/s2c1.html" data-start="231.162" data-duration="13.918" data-track-index="0"></div>
+  <div id="scene-s2c2" data-composition-id="s2c2" data-composition-src="compositions/cards/s2c2.html" data-start="245.08" data-duration="11.254" data-track-index="0"></div>
+  <div id="scene-s2c3" data-composition-id="s2c3" data-composition-src="compositions/cards/s2c3.html" data-start="256.334" data-duration="12.67" data-track-index="0"></div>
+  <div id="scene-s2c4" data-composition-id="s2c4" data-composition-src="compositions/cards/s2c4.html" data-start="269.004" data-duration="10.462" data-track-index="0"></div>
+  <div id="scene-s2m" data-composition-id="s2m" data-composition-src="compositions/cards/s2m.html" data-start="279.466" data-duration="19.41" data-track-index="0"></div>
+  <div id="scene-section-s3" data-composition-id="section-s3" data-composition-src="compositions/blocks/section-s3.html" data-start="298.876" data-duration="4.5" data-track-index="0"></div>
+  <div id="scene-s3c0" data-composition-id="s3c0" data-composition-src="compositions/cards/s3c0.html" data-start="303.376" data-duration="12.07" data-track-index="0"></div>
+  <div id="scene-s3c1" data-composition-id="s3c1" data-composition-src="compositions/cards/s3c1.html" data-start="315.446" data-duration="13.318" data-track-index="0"></div>
+  <div id="scene-s3c2" data-composition-id="s3c2" data-composition-src="compositions/cards/s3c2.html" data-start="328.764" data-duration="12.406" data-track-index="0"></div>
+  <div id="scene-s3c3" data-composition-id="s3c3" data-composition-src="compositions/cards/s3c3.html" data-start="341.17" data-duration="12.382" data-track-index="0"></div>
+  <div id="scene-s3c4" data-composition-id="s3c4" data-composition-src="compositions/cards/s3c4.html" data-start="353.552" data-duration="13.822" data-track-index="0"></div>
+  <div id="scene-s3m" data-composition-id="s3m" data-composition-src="compositions/cards/s3m.html" data-start="367.374" data-duration="21.618" data-track-index="0"></div>
+  <div id="scene-section-s4" data-composition-id="section-s4" data-composition-src="compositions/blocks/section-s4.html" data-start="388.992" data-duration="4.5" data-track-index="0"></div>
+  <div id="scene-s4c0" data-composition-id="s4c0" data-composition-src="compositions/cards/s4c0.html" data-start="393.492" data-duration="15.046" data-track-index="0"></div>
+  <div id="scene-s4c1" data-composition-id="s4c1" data-composition-src="compositions/cards/s4c1.html" data-start="408.538" data-duration="13.15" data-track-index="0"></div>
+  <div id="scene-s4c2" data-composition-id="s4c2" data-composition-src="compositions/cards/s4c2.html" data-start="421.688" data-duration="13.774" data-track-index="0"></div>
+  <div id="scene-s4c3" data-composition-id="s4c3" data-composition-src="compositions/cards/s4c3.html" data-start="435.462" data-duration="15.718" data-track-index="0"></div>
+  <div id="scene-s4c4" data-composition-id="s4c4" data-composition-src="compositions/cards/s4c4.html" data-start="451.18" data-duration="14.062" data-track-index="0"></div>
+  <div id="scene-s4m" data-composition-id="s4m" data-composition-src="compositions/cards/s4m.html" data-start="465.242" data-duration="20.13" data-track-index="0"></div>
+  <div id="scene-recap" data-composition-id="recap" data-composition-src="compositions/blocks/recap.html" data-start="485.372" data-duration="9" data-track-index="0"></div>
+  <div id="scene-cta" data-composition-id="cta" data-composition-src="compositions/blocks/cta.html" data-start="494.372" data-duration="8" data-track-index="0"></div>
+</div>
+</body>
+</html>

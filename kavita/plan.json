@@ -1,0 +1,388 @@
+{
+ "schema": 1,
+ "sid": "KAV-FULL-01",
+ "cards": 10,
+ "seconds": 640.552,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\kavita\\hf",
+ "blocks": [
+  {
+   "id": "intro",
+   "kind": "intro",
+   "start": 0.0,
+   "seconds": 8.0
+  },
+  {
+   "id": "contents",
+   "kind": "contents",
+   "start": 8.0,
+   "seconds": 8.0
+  },
+  {
+   "id": "p00",
+   "kind": "card",
+   "i": 0,
+   "start": 16.0,
+   "seconds": 62.212
+  },
+  {
+   "id": "p01",
+   "kind": "card",
+   "i": 1,
+   "start": 78.212,
+   "seconds": 61.78
+  },
+  {
+   "id": "p02",
+   "kind": "card",
+   "i": 2,
+   "start": 139.992,
+   "seconds": 60.172
+  },
+  {
+   "id": "p03",
+   "kind": "card",
+   "i": 3,
+   "start": 200.164,
+   "seconds": 61.612
+  },
+  {
+   "id": "p04",
+   "kind": "card",
+   "i": 4,
+   "start": 261.776,
+   "seconds": 61.588
+  },
+  {
+   "id": "p05",
+   "kind": "card",
+   "i": 5,
+   "start": 323.364,
+   "seconds": 58.444
+  },
+  {
+   "id": "p06",
+   "kind": "card",
+   "i": 6,
+   "start": 381.808,
+   "seconds": 61.732
+  },
+  {
+   "id": "p07",
+   "kind": "card",
+   "i": 7,
+   "start": 443.54,
+   "seconds": 56.692
+  },
+  {
+   "id": "p08",
+   "kind": "card",
+   "i": 8,
+   "start": 500.232,
+   "seconds": 61.804
+  },
+  {
+   "id": "p09",
+   "kind": "card",
+   "i": 9,
+   "start": 562.036,
+   "seconds": 61.516
+  },
+  {
+   "id": "recap",
+   "kind": "recap",
+   "start": 623.552,
+   "seconds": 9.0
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "start": 632.552,
+   "seconds": 8.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "start": 16.0,
+   "seconds": 62.212,
+   "lines": [
+    0.55,
+    5.074,
+    9.334,
+    13.522
+   ],
+   "hi": 17.788,
+   "words": 30.886,
+   "game": 37.72,
+   "ans": 40.32,
+   "rep": [
+    43.124,
+    47.598,
+    51.808,
+    55.946
+   ]
+  },
+  {
+   "i": 1,
+   "start": 78.212,
+   "seconds": 61.78,
+   "lines": [
+    0.55,
+    4.762,
+    8.926,
+    12.922
+   ],
+   "hi": 17.428,
+   "words": 30.574,
+   "game": 37.48,
+   "ans": 40.08,
+   "rep": [
+    43.052,
+    47.214,
+    51.328,
+    55.274
+   ]
+  },
+  {
+   "i": 2,
+   "start": 139.992,
+   "seconds": 60.172,
+   "lines": [
+    0.55,
+    4.738,
+    8.878,
+    13.09
+   ],
+   "hi": 16.996,
+   "words": 28.414,
+   "game": 36.328,
+   "ans": 38.928,
+   "rep": [
+    41.876,
+    46.014,
+    50.104,
+    54.266
+   ]
+  },
+  {
+   "i": 3,
+   "start": 200.164,
+   "seconds": 61.612,
+   "lines": [
+    0.55,
+    4.858,
+    9.622,
+    13.666
+   ],
+   "hi": 18.028,
+   "words": 29.95,
+   "game": 36.856,
+   "ans": 39.456,
+   "rep": [
+    42.284,
+    46.542,
+    51.256,
+    55.25
+   ]
+  },
+  {
+   "i": 4,
+   "start": 261.776,
+   "seconds": 61.588,
+   "lines": [
+    0.55,
+    4.306,
+    8.95,
+    12.754
+   ],
+   "hi": 16.66,
+   "words": 31.462,
+   "game": 38.152,
+   "ans": 40.752,
+   "rep": [
+    43.628,
+    47.334,
+    51.928,
+    55.682
+   ]
+  },
+  {
+   "i": 5,
+   "start": 323.364,
+   "seconds": 58.444,
+   "lines": [
+    0.55,
+    4.45,
+    8.182,
+    11.818
+   ],
+   "hi": 15.892,
+   "words": 29.47,
+   "game": 35.992,
+   "ans": 38.592,
+   "rep": [
+    41.252,
+    45.102,
+    48.784,
+    52.37
+   ]
+  },
+  {
+   "i": 6,
+   "start": 381.808,
+   "seconds": 61.732,
+   "lines": [
+    0.55,
+    4.642,
+    8.734,
+    12.634
+   ],
+   "hi": 16.804,
+   "words": 31.27,
+   "game": 38.248,
+   "ans": 40.848,
+   "rep": [
+    43.628,
+    47.67,
+    51.712,
+    55.562
+   ]
+  },
+  {
+   "i": 7,
+   "start": 443.54,
+   "seconds": 56.692,
+   "lines": [
+    0.55,
+    4.018,
+    7.27,
+    11.146
+   ],
+   "hi": 15.004,
+   "words": 28.39,
+   "game": 35.176,
+   "ans": 37.776,
+   "rep": [
+    40.388,
+    43.806,
+    47.008,
+    50.834
+   ]
+  },
+  {
+   "i": 8,
+   "start": 500.232,
+   "seconds": 61.804,
+   "lines": [
+    0.55,
+    4.834,
+    9.094,
+    13.21
+   ],
+   "hi": 17.212,
+   "words": 31.246,
+   "game": 37.84,
+   "ans": 40.44,
+   "rep": [
+    43.292,
+    47.526,
+    51.736,
+    55.802
+   ]
+  },
+  {
+   "i": 9,
+   "start": 562.036,
+   "seconds": 61.516,
+   "lines": [
+    0.55,
+    4.378,
+    8.518,
+    12.61
+   ],
+   "hi": 16.684,
+   "words": 31.102,
+   "game": 38.272,
+   "ans": 40.872,
+   "rep": [
+    43.532,
+    47.31,
+    51.4,
+    55.442
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "i": 0,
+   "title": "पावसा आला",
+   "roman": "Pavsa Aala",
+   "theme": "Rain",
+   "image_file": "img_00.webp"
+  },
+  {
+   "i": 1,
+   "title": "चिऊ ताई",
+   "roman": "Chiu Tai",
+   "theme": "Sparrow",
+   "image_file": "img_01.webp"
+  },
+  {
+   "i": 2,
+   "title": "चांदोबा",
+   "roman": "Chandoba",
+   "theme": "Moon",
+   "image_file": "img_02.webp"
+  },
+  {
+   "i": 3,
+   "title": "सूर्या दादा",
+   "roman": "Surya Dada",
+   "theme": "Sun",
+   "image_file": "img_03.webp"
+  },
+  {
+   "i": 4,
+   "title": "फुलांची बाग",
+   "roman": "Phulanchi Bag",
+   "theme": "Flower Garden",
+   "image_file": "img_04.webp"
+  },
+  {
+   "i": 5,
+   "title": "माझं गाव",
+   "roman": "Majha Gaav",
+   "theme": "My Village",
+   "image_file": "img_05.webp"
+  },
+  {
+   "i": 6,
+   "title": "शाळेची घंटा",
+   "roman": "Shalechi Ghanta",
+   "theme": "School Bell",
+   "image_file": "img_06.webp"
+  },
+  {
+   "i": 7,
+   "title": "आईची माया",
+   "roman": "Aai Chi Maya",
+   "theme": "Mother's Love",
+   "image_file": "img_07.webp"
+  },
+  {
+   "i": 8,
+   "title": "खेळूया",
+   "roman": "Kheluya",
+   "theme": "Let's Play",
+   "image_file": "img_08.webp"
+  },
+  {
+   "i": 9,
+   "title": "झोप",
+   "roman": "Zop",
+   "theme": "Sleep",
+   "image_file": "img_09.webp"
+  }
+ ]
+}

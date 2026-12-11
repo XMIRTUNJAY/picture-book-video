@@ -1,0 +1,648 @@
+{
+ "schema": 1,
+ "sid": "GOS-FULL-01",
+ "cards": 30,
+ "seconds": 502.372,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\goshti\\hf",
+ "blocks": [
+  {
+   "id": "intro",
+   "kind": "intro",
+   "start": 0.0,
+   "seconds": 8.0
+  },
+  {
+   "id": "contents",
+   "kind": "contents",
+   "start": 8.0,
+   "seconds": 8.0
+  },
+  {
+   "id": "section-s0",
+   "kind": "section",
+   "si": 0,
+   "start": 16.0,
+   "seconds": 4.5
+  },
+  {
+   "id": "s0c0",
+   "kind": "card",
+   "si": 0,
+   "j": 0,
+   "start": 20.5,
+   "seconds": 12.67
+  },
+  {
+   "id": "s0c1",
+   "kind": "card",
+   "si": 0,
+   "j": 1,
+   "start": 33.17,
+   "seconds": 17.782
+  },
+  {
+   "id": "s0c2",
+   "kind": "card",
+   "si": 0,
+   "j": 2,
+   "start": 50.952,
+   "seconds": 14.422
+  },
+  {
+   "id": "s0c3",
+   "kind": "card",
+   "si": 0,
+   "j": 3,
+   "start": 65.374,
+   "seconds": 14.134
+  },
+  {
+   "id": "s0c4",
+   "kind": "card",
+   "si": 0,
+   "j": 4,
+   "start": 79.508,
+   "seconds": 16.486
+  },
+  {
+   "id": "s0m",
+   "kind": "moral",
+   "si": 0,
+   "start": 95.994,
+   "seconds": 20.97
+  },
+  {
+   "id": "section-s1",
+   "kind": "section",
+   "si": 1,
+   "start": 116.964,
+   "seconds": 4.5
+  },
+  {
+   "id": "s1c0",
+   "kind": "card",
+   "si": 1,
+   "j": 0,
+   "start": 121.464,
+   "seconds": 12.886
+  },
+  {
+   "id": "s1c1",
+   "kind": "card",
+   "si": 1,
+   "j": 1,
+   "start": 134.35,
+   "seconds": 15.118
+  },
+  {
+   "id": "s1c2",
+   "kind": "card",
+   "si": 1,
+   "j": 2,
+   "start": 149.468,
+   "seconds": 15.19
+  },
+  {
+   "id": "s1c3",
+   "kind": "card",
+   "si": 1,
+   "j": 3,
+   "start": 164.658,
+   "seconds": 12.406
+  },
+  {
+   "id": "s1c4",
+   "kind": "card",
+   "si": 1,
+   "j": 4,
+   "start": 177.064,
+   "seconds": 13.678
+  },
+  {
+   "id": "s1m",
+   "kind": "moral",
+   "si": 1,
+   "start": 190.742,
+   "seconds": 20.514
+  },
+  {
+   "id": "section-s2",
+   "kind": "section",
+   "si": 2,
+   "start": 211.256,
+   "seconds": 4.5
+  },
+  {
+   "id": "s2c0",
+   "kind": "card",
+   "si": 2,
+   "j": 0,
+   "start": 215.756,
+   "seconds": 15.406
+  },
+  {
+   "id": "s2c1",
+   "kind": "card",
+   "si": 2,
+   "j": 1,
+   "start": 231.162,
+   "seconds": 13.918
+  },
+  {
+   "id": "s2c2",
+   "kind": "card",
+   "si": 2,
+   "j": 2,
+   "start": 245.08,
+   "seconds": 11.254
+  },
+  {
+   "id": "s2c3",
+   "kind": "card",
+   "si": 2,
+   "j": 3,
+   "start": 256.334,
+   "seconds": 12.67
+  },
+  {
+   "id": "s2c4",
+   "kind": "card",
+   "si": 2,
+   "j": 4,
+   "start": 269.004,
+   "seconds": 10.462
+  },
+  {
+   "id": "s2m",
+   "kind": "moral",
+   "si": 2,
+   "start": 279.466,
+   "seconds": 19.41
+  },
+  {
+   "id": "section-s3",
+   "kind": "section",
+   "si": 3,
+   "start": 298.876,
+   "seconds": 4.5
+  },
+  {
+   "id": "s3c0",
+   "kind": "card",
+   "si": 3,
+   "j": 0,
+   "start": 303.376,
+   "seconds": 12.07
+  },
+  {
+   "id": "s3c1",
+   "kind": "card",
+   "si": 3,
+   "j": 1,
+   "start": 315.446,
+   "seconds": 13.318
+  },
+  {
+   "id": "s3c2",
+   "kind": "card",
+   "si": 3,
+   "j": 2,
+   "start": 328.764,
+   "seconds": 12.406
+  },
+  {
+   "id": "s3c3",
+   "kind": "card",
+   "si": 3,
+   "j": 3,
+   "start": 341.17,
+   "seconds": 12.382
+  },
+  {
+   "id": "s3c4",
+   "kind": "card",
+   "si": 3,
+   "j": 4,
+   "start": 353.552,
+   "seconds": 13.822
+  },
+  {
+   "id": "s3m",
+   "kind": "moral",
+   "si": 3,
+   "start": 367.374,
+   "seconds": 21.618
+  },
+  {
+   "id": "section-s4",
+   "kind": "section",
+   "si": 4,
+   "start": 388.992,
+   "seconds": 4.5
+  },
+  {
+   "id": "s4c0",
+   "kind": "card",
+   "si": 4,
+   "j": 0,
+   "start": 393.492,
+   "seconds": 15.046
+  },
+  {
+   "id": "s4c1",
+   "kind": "card",
+   "si": 4,
+   "j": 1,
+   "start": 408.538,
+   "seconds": 13.15
+  },
+  {
+   "id": "s4c2",
+   "kind": "card",
+   "si": 4,
+   "j": 2,
+   "start": 421.688,
+   "seconds": 13.774
+  },
+  {
+   "id": "s4c3",
+   "kind": "card",
+   "si": 4,
+   "j": 3,
+   "start": 435.462,
+   "seconds": 15.718
+  },
+  {
+   "id": "s4c4",
+   "kind": "card",
+   "si": 4,
+   "j": 4,
+   "start": 451.18,
+   "seconds": 14.062
+  },
+  {
+   "id": "s4m",
+   "kind": "moral",
+   "si": 4,
+   "start": 465.242,
+   "seconds": 20.13
+  },
+  {
+   "id": "recap",
+   "kind": "recap",
+   "start": 485.372,
+   "seconds": 9.0
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "start": 494.372,
+   "seconds": 8.0
+  }
+ ],
+ "timeline": [
+  {
+   "id": "s0c0",
+   "si": 0,
+   "j": 0,
+   "start": 20.5,
+   "seconds": 12.67,
+   "mr": 0.5,
+   "hi": 4.618,
+   "en": 9.07
+  },
+  {
+   "id": "s0c1",
+   "si": 0,
+   "j": 1,
+   "start": 33.17,
+   "seconds": 17.782,
+   "mr": 0.5,
+   "hi": 7.306,
+   "en": 14.182
+  },
+  {
+   "id": "s0c2",
+   "si": 0,
+   "j": 2,
+   "start": 50.952,
+   "seconds": 14.422,
+   "mr": 0.5,
+   "hi": 5.266,
+   "en": 10.822
+  },
+  {
+   "id": "s0c3",
+   "si": 0,
+   "j": 3,
+   "start": 65.374,
+   "seconds": 14.134,
+   "mr": 0.5,
+   "hi": 5.506,
+   "en": 10.534
+  },
+  {
+   "id": "s0c4",
+   "si": 0,
+   "j": 4,
+   "start": 79.508,
+   "seconds": 16.486,
+   "mr": 0.5,
+   "hi": 6.274,
+   "en": 12.886
+  },
+  {
+   "id": "s0m",
+   "si": 0,
+   "j": -1,
+   "start": 95.994,
+   "seconds": 20.97,
+   "moral": 0.5,
+   "moral_hi": 3.706,
+   "words": 7.106,
+   "ques": 14.034
+  },
+  {
+   "id": "s1c0",
+   "si": 1,
+   "j": 0,
+   "start": 121.464,
+   "seconds": 12.886,
+   "mr": 0.5,
+   "hi": 4.882,
+   "en": 9.286
+  },
+  {
+   "id": "s1c1",
+   "si": 1,
+   "j": 1,
+   "start": 134.35,
+   "seconds": 15.118,
+   "mr": 0.5,
+   "hi": 6.274,
+   "en": 11.518
+  },
+  {
+   "id": "s1c2",
+   "si": 1,
+   "j": 2,
+   "start": 149.468,
+   "seconds": 15.19,
+   "mr": 0.5,
+   "hi": 6.01,
+   "en": 11.59
+  },
+  {
+   "id": "s1c3",
+   "si": 1,
+   "j": 3,
+   "start": 164.658,
+   "seconds": 12.406,
+   "mr": 0.5,
+   "hi": 4.594,
+   "en": 8.806
+  },
+  {
+   "id": "s1c4",
+   "si": 1,
+   "j": 4,
+   "start": 177.064,
+   "seconds": 13.678,
+   "mr": 0.5,
+   "hi": 5.146,
+   "en": 10.078
+  },
+  {
+   "id": "s1m",
+   "si": 1,
+   "j": -1,
+   "start": 190.742,
+   "seconds": 20.514,
+   "moral": 0.5,
+   "moral_hi": 4.57,
+   "words": 8.81,
+   "ques": 15.57
+  },
+  {
+   "id": "s2c0",
+   "si": 2,
+   "j": 0,
+   "start": 215.756,
+   "seconds": 15.406,
+   "mr": 0.5,
+   "hi": 6.082,
+   "en": 11.806
+  },
+  {
+   "id": "s2c1",
+   "si": 2,
+   "j": 1,
+   "start": 231.162,
+   "seconds": 13.918,
+   "mr": 0.5,
+   "hi": 5.626,
+   "en": 10.318
+  },
+  {
+   "id": "s2c2",
+   "si": 2,
+   "j": 2,
+   "start": 245.08,
+   "seconds": 11.254,
+   "mr": 0.5,
+   "hi": 4.066,
+   "en": 7.654
+  },
+  {
+   "id": "s2c3",
+   "si": 2,
+   "j": 3,
+   "start": 256.334,
+   "seconds": 12.67,
+   "mr": 0.5,
+   "hi": 4.762,
+   "en": 9.07
+  },
+  {
+   "id": "s2c4",
+   "si": 2,
+   "j": 4,
+   "start": 269.004,
+   "seconds": 10.462,
+   "mr": 0.5,
+   "hi": 3.778,
+   "en": 6.862
+  },
+  {
+   "id": "s2m",
+   "si": 2,
+   "j": -1,
+   "start": 279.466,
+   "seconds": 19.41,
+   "moral": 0.5,
+   "moral_hi": 3.682,
+   "words": 7.49,
+   "ques": 14.418
+  },
+  {
+   "id": "s3c0",
+   "si": 3,
+   "j": 0,
+   "start": 303.376,
+   "seconds": 12.07,
+   "mr": 0.5,
+   "hi": 4.402,
+   "en": 8.47
+  },
+  {
+   "id": "s3c1",
+   "si": 3,
+   "j": 1,
+   "start": 315.446,
+   "seconds": 13.318,
+   "mr": 0.5,
+   "hi": 5.242,
+   "en": 9.718
+  },
+  {
+   "id": "s3c2",
+   "si": 3,
+   "j": 2,
+   "start": 328.764,
+   "seconds": 12.406,
+   "mr": 0.5,
+   "hi": 4.666,
+   "en": 8.806
+  },
+  {
+   "id": "s3c3",
+   "si": 3,
+   "j": 3,
+   "start": 341.17,
+   "seconds": 12.382,
+   "mr": 0.5,
+   "hi": 4.69,
+   "en": 8.782
+  },
+  {
+   "id": "s3c4",
+   "si": 3,
+   "j": 4,
+   "start": 353.552,
+   "seconds": 13.822,
+   "mr": 0.5,
+   "hi": 5.458,
+   "en": 10.222
+  },
+  {
+   "id": "s3m",
+   "si": 3,
+   "j": -1,
+   "start": 367.374,
+   "seconds": 21.618,
+   "moral": 0.5,
+   "moral_hi": 4.522,
+   "words": 8.93,
+   "ques": 15.978
+  },
+  {
+   "id": "s4c0",
+   "si": 4,
+   "j": 0,
+   "start": 393.492,
+   "seconds": 15.046,
+   "mr": 0.5,
+   "hi": 5.722,
+   "en": 11.446
+  },
+  {
+   "id": "s4c1",
+   "si": 4,
+   "j": 1,
+   "start": 408.538,
+   "seconds": 13.15,
+   "mr": 0.5,
+   "hi": 4.882,
+   "en": 9.55
+  },
+  {
+   "id": "s4c2",
+   "si": 4,
+   "j": 2,
+   "start": 421.688,
+   "seconds": 13.774,
+   "mr": 0.5,
+   "hi": 5.122,
+   "en": 10.174
+  },
+  {
+   "id": "s4c3",
+   "si": 4,
+   "j": 3,
+   "start": 435.462,
+   "seconds": 15.718,
+   "mr": 0.5,
+   "hi": 6.274,
+   "en": 12.118
+  },
+  {
+   "id": "s4c4",
+   "si": 4,
+   "j": 4,
+   "start": 451.18,
+   "seconds": 14.062,
+   "mr": 0.5,
+   "hi": 5.458,
+   "en": 10.462
+  },
+  {
+   "id": "s4m",
+   "si": 4,
+   "j": -1,
+   "start": 465.242,
+   "seconds": 20.13,
+   "moral": 0.5,
+   "moral_hi": 3.73,
+   "words": 7.49,
+   "ques": 14.97
+  }
+ ],
+ "entries": [
+  {
+   "i": 0,
+   "id": "sasa",
+   "marathi": "ससा आणि कासव",
+   "english": "Rabbit and Tortoise",
+   "cover": "img_00.webp"
+  },
+  {
+   "i": 1,
+   "id": "singh",
+   "marathi": "सिंह आणि उंदीर",
+   "english": "Lion and Mouse",
+   "cover": "img_04.webp"
+  },
+  {
+   "i": 2,
+   "id": "kavla",
+   "marathi": "तहानलेला कावळा",
+   "english": "Thirsty Crow",
+   "cover": "img_07.webp"
+  },
+  {
+   "i": 3,
+   "id": "kolha",
+   "marathi": "कोल्हा आणि द्राक्षे",
+   "english": "Fox and Grapes",
+   "cover": "img_12.webp"
+  },
+  {
+   "i": 4,
+   "id": "makad",
+   "marathi": "माकड आणि टोपीवाला",
+   "english": "Monkey and Cap Seller",
+   "cover": "img_16.webp"
+  }
+ ]
+}
