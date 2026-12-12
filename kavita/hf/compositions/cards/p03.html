@@ -168,6 +168,27 @@ main { position:absolute; top:122px; left:64px; right:64px; bottom:92px;
   clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%); }
 .en-label { font-family:'NotoSans'; font-size:16px; font-weight:700; letter-spacing:2.5px;
   text-transform:uppercase; color:var(--accent-deep,var(--accent)); }
+.stage-zone { position:absolute; left:0; right:0; top:0; height:var(--imgzone,648px); overflow:hidden; }
+.stage-zone img.bg { width:100%; height:100%; object-fit:cover; object-position:50% 40%; display:block; }
+.strip { position:absolute; left:0; right:0; top:var(--imgzone,648px); bottom:0; z-index:4;
+  background:linear-gradient(180deg,#FFFDF6,#FFF1D4); border-top:6px solid var(--accent);
+  box-shadow:0 -18px 40px rgba(45,27,21,.18);
+  display:grid; grid-template-columns:1fr 700px; gap:44px; padding:26px 64px 30px; }
+.strip.story { grid-template-columns:1fr 640px; }
+.strip .poem-title { font-size:56px; }
+.title-row { display:flex; align-items:baseline; gap:18px; }
+.strip .hindi-box { margin-top:0; }
+.strip .hindi-box .txt { font-size:23px; }
+.strip .words-row { margin-top:14px; }
+.strip .game { margin-top:16px; }
+.strip .pline { display:flex; align-items:baseline; gap:16px; padding:9px 18px; }
+.strip .pline .mr { font-size:27px; white-space:nowrap; }
+.strip .pline .roman { margin-left:auto; margin-top:0; font-size:17px; white-space:nowrap; }
+.strip .sent { font-size:46px; margin-top:10px; }
+.strip .moral-big { font-size:52px; }
+.words-col { flex-direction:column; }
+.words-col .wchip { display:flex; align-items:baseline; gap:14px; }
+.words-col .wsub { margin-top:0; }
 .contents-wrap { position:absolute; inset:0; display:flex; flex-direction:column;
   align-items:center; padding:64px 90px 54px; }
 .contents-wrap h1 { margin:0; font-size:92px; line-height:1; color:var(--ink); }
@@ -252,32 +273,28 @@ main { position:absolute; top:122px; left:64px; right:64px; bottom:92px;
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="p03" data-width="1920" data-height="1080" style="--accent:#B7790A;--accent-soft:#FCEBC8;--accent-deep:#835606">
+<div id="root" data-composition-id="p03" data-width="1920" data-height="1080" style="--accent:#B7790A;--accent-soft:#FCEBC8;--accent-deep:#835606;--imgzone:580px">
   <div class="rail"><div class="fill" style="width:30.0%"></div></div>
   
-  <div class="stage" id="stageWrap"><img id="photo-img" class="bg" src="assets/images/img_03.webp" alt="सूर्या दादा" /></div>
-  <div class="scrim-top"></div><div class="scrim-bl"></div>
+  <div class="stage-zone" id="stageWrap"><img id="photo-img" class="bg" src="assets/images/img_03.webp" alt="सूर्या दादा" style="object-position:50% 42%" /></div>
+  <div class="scrim-top"></div>
   <div id="starbadge" class="star-badge" style="top:20%;left:80%">★</div>
   <header>
     <div class="brand"><span class="mark">क</span><span>माझी कविता पुस्तक<small>Learn Marathi</small></span></div>
     <div class="counter"><span class="catpill">कविता · POEM 4</span><span class="count">4 / 10</span></div>
   </header>
-  <div class="poem-overlay">
-    <div class="p-title-zone">
-      <div id="ptitle" class="poem-title">सूर्या दादा</div>
-      <div id="proman" class="poem-roman">Surya Dada · Sun</div>
-    </div>
-    <div class="p-lines-zone">
+  <div class="strip" id="strip">
+    <div class="strip-left">
+      <div class="title-row"><div id="ptitle" class="poem-title">सूर्या दादा</div>
+      <div id="proman" class="poem-roman">Surya Dada · Sun</div></div>
       <div class="lines-head"><span class="label">म्हणूया · Sing along</span>
       <span id="again" class="again">पुन्हा म्हणूया · Again!</span></div>
       <div class="lines"><div class="pline" id="ln0"><div class="mr"><span class="kw" id="w0_0">सूर्या</span> <span class="kw" id="w0_1">दादा</span> <span class="kw" id="w0_2">उठला,</span> <span class="kw" id="w0_3">पूर्वेला</span> <span class="kw" id="w0_4">हसला</span></div><div class="roman">Surya dada uthla, purvela hasla</div></div><div class="pline" id="ln1"><div class="mr"><span class="kw" id="w1_0">सगळे</span> <span class="kw" id="w1_1">जग</span> <span class="kw" id="w1_2">जागे</span> <span class="kw" id="w1_3">झाले,</span> <span class="kw" id="w1_4">पक्षी</span> <span class="kw" id="w1_5">गाऊ</span> <span class="kw" id="w1_6">लागला</span></div><div class="roman">Sagle jag jage zhale, pakshi gau lagla</div></div><div class="pline" id="ln2"><div class="mr"><span class="kw" id="w2_0">किरण</span> <span class="kw" id="w2_1">घेऊन</span> <span class="kw" id="w2_2">आला,</span> <span class="kw" id="w2_3">अंधार</span> <span class="kw" id="w2_4">पळाला</span></div><div class="roman">Kiran gheun aala, andhar palala</div></div><div class="pline" id="ln3"><div class="mr"><span class="kw" id="w3_0">सूर्या</span> <span class="kw" id="w3_1">दादा,</span> <span class="kw" id="w3_2">तू</span> <span class="kw" id="w3_3">खूप</span> <span class="kw" id="w3_4">छान</span> <span class="kw" id="w3_5">आहेस</span></div><div class="roman">Surya dada, tu khup chhan aahes</div></div></div>
     </div>
-    <div class="p-hindi-zone">
+    <div class="strip-right">
       <div id="hindibox" class="hindi-box"><div class="label">हिंदी अर्थ · Hindi meaning</div>
       <div class="txt">सूरज दादा उठे, पूर्व में हँसे। सारी दुनिया जाग गई, पक्षी गाने लगे। किरण लाए, अँधेरा भाग गया।</div></div>
-    </div>
-    <div class="p-words-zone"><div id="wordsrow" class="words-row"><div class="wchip"><div class="wmr">सूर्य</div><div class="wsub">surya · सूरज · sun</div></div><div class="wchip"><div class="wmr">किरण</div><div class="wsub">kiran · किरण · ray</div></div><div class="wchip"><div class="wmr">पक्षी</div><div class="wsub">pakshi · पक्षी · bird</div></div></div></div>
-    <div class="p-game-zone">
+      <div id="wordsrow" class="words-row"><div class="wchip"><div class="wmr">सूर्य</div><div class="wsub">surya · सूरज · sun</div></div><div class="wchip"><div class="wmr">किरण</div><div class="wsub">kiran · किरण · ray</div></div><div class="wchip"><div class="wmr">पक्षी</div><div class="wsub">pakshi · पक्षी · bird</div></div></div>
       <div id="game" class="game"><div class="glabel">शब्द शोधा · Fill the blank</div>
       <div class="q">___ दादा उठला</div>
       <div class="opts"><div class="opt" id="opt-right">सूर्या</div><div class="opt" id="opt1">चांदोबा</div></div>

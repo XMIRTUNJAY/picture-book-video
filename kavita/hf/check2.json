@@ -1,0 +1,4035 @@
+﻿{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 15
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 9,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 39.384,
+        "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -128.54,
+          "top": -38.83,
+          "right": 2048.54,
+          "bottom": 618.83,
+          "width": 2177.09,
+          "height": 657.66
+        },
+        "containerSelector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 580,
+          "width": 1920,
+          "height": 580
+        },
+        "overflow": {
+          "left": 128.54,
+          "right": 128.54,
+          "top": 38.83,
+          "bottom": 38.83
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "photo-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/p00.html",
+        "bbox": {
+          "x": -128.54,
+          "y": -38.83,
+          "width": 2177.09,
+          "height": 657.66
+        },
+        "firstSeen": 39.384,
+        "lastSeen": 39.384,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.384
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 118.151,
+        "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -140.83,
+          "top": -42.54,
+          "right": 2060.83,
+          "bottom": 622.54,
+          "width": 2201.66,
+          "height": 665.09
+        },
+        "containerSelector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 580,
+          "width": 1920,
+          "height": 580
+        },
+        "overflow": {
+          "left": 140.83,
+          "right": 140.83,
+          "top": 42.54,
+          "bottom": 42.54
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "photo-img__hf2",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/p01.html",
+        "bbox": {
+          "x": -140.83,
+          "y": -42.54,
+          "width": 2201.66,
+          "height": 665.09
+        },
+        "firstSeen": 118.151,
+        "lastSeen": 118.151,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          118.151
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 196.918,
+        "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -154.75,
+          "top": -46.75,
+          "right": 2074.75,
+          "bottom": 626.75,
+          "width": 2229.5,
+          "height": 673.5
+        },
+        "containerSelector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 580,
+          "width": 1920,
+          "height": 580
+        },
+        "overflow": {
+          "left": 154.75,
+          "right": 154.75,
+          "top": 46.75,
+          "bottom": 46.75
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "photo-img__hf3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/p02.html",
+        "bbox": {
+          "x": -154.75,
+          "y": -46.75,
+          "width": 2229.5,
+          "height": 673.5
+        },
+        "firstSeen": 196.918,
+        "lastSeen": 196.918,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          196.918
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 275.685,
+        "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -168.67,
+          "top": -50.95,
+          "right": 2088.67,
+          "bottom": 630.95,
+          "width": 2257.34,
+          "height": 681.91
+        },
+        "containerSelector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 580,
+          "width": 1920,
+          "height": 580
+        },
+        "overflow": {
+          "left": 168.67,
+          "right": 168.67,
+          "top": 50.95,
+          "bottom": 50.95
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "photo-img__hf4",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/p03.html",
+        "bbox": {
+          "x": -168.67,
+          "y": -50.95,
+          "width": 2257.34,
+          "height": 681.91
+        },
+        "firstSeen": 275.685,
+        "lastSeen": 275.685,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          275.685
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 354.452,
+        "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -181.82,
+          "top": -54.93,
+          "right": 2101.82,
+          "bottom": 634.93,
+          "width": 2283.65,
+          "height": 689.85
+        },
+        "containerSelector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 580,
+          "width": 1920,
+          "height": 580
+        },
+        "overflow": {
+          "left": 181.82,
+          "right": 181.82,
+          "top": 54.93,
+          "bottom": 54.93
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "photo-img__hf5",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/p04.html",
+        "bbox": {
+          "x": -181.82,
+          "y": -54.93,
+          "width": 2283.65,
+          "height": 689.85
+        },
+        "firstSeen": 354.452,
+        "lastSeen": 354.452,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          354.452
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 433.219,
+        "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -122.11,
+          "top": -36.89,
+          "right": 2042.11,
+          "bottom": 616.89,
+          "width": 2164.22,
+          "height": 653.78
+        },
+        "containerSelector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 580,
+          "width": 1920,
+          "height": 580
+        },
+        "overflow": {
+          "left": 122.11,
+          "right": 122.11,
+          "top": 36.89,
+          "bottom": 36.89
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "photo-img__hf7",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/p06.html",
+        "bbox": {
+          "x": -122.11,
+          "y": -36.89,
+          "width": 2164.22,
+          "height": 653.78
+        },
+        "firstSeen": 433.219,
+        "lastSeen": 433.219,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          433.219
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 511.986,
+        "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -136.8,
+          "top": -41.33,
+          "right": 2056.8,
+          "bottom": 621.33,
+          "width": 2193.6,
+          "height": 662.65
+        },
+        "containerSelector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 580,
+          "width": 1920,
+          "height": 580
+        },
+        "overflow": {
+          "left": 136.8,
+          "right": 136.8,
+          "top": 41.33,
+          "bottom": 41.33
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "photo-img__hf8",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/p07.html",
+        "bbox": {
+          "x": -136.8,
+          "y": -41.33,
+          "width": 2193.6,
+          "height": 662.65
+        },
+        "firstSeen": 511.986,
+        "lastSeen": 511.986,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          511.986
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 590.753,
+        "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -154.37,
+          "top": -46.63,
+          "right": 2074.37,
+          "bottom": 626.63,
+          "width": 2228.74,
+          "height": 673.26
+        },
+        "containerSelector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 580,
+          "width": 1920,
+          "height": 580
+        },
+        "overflow": {
+          "left": 154.37,
+          "right": 154.37,
+          "top": 46.63,
+          "bottom": 46.63
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "photo-img__hf9",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/p08.html",
+        "bbox": {
+          "x": -154.37,
+          "y": -46.63,
+          "width": 2228.74,
+          "height": 673.26
+        },
+        "firstSeen": 590.753,
+        "lastSeen": 590.753,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          590.753
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 669.52,
+        "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -167.42,
+          "top": -50.58,
+          "right": 2087.42,
+          "bottom": 630.58,
+          "width": 2254.85,
+          "height": 681.15
+        },
+        "containerSelector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 580,
+          "width": 1920,
+          "height": 580
+        },
+        "overflow": {
+          "left": 167.42,
+          "right": 167.42,
+          "top": 50.58,
+          "bottom": 50.58
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "photo-img__hf10",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/cards/p09.html",
+        "bbox": {
+          "x": -167.42,
+          "y": -50.58,
+          "width": 2254.85,
+          "height": 681.15
+        },
+        "firstSeen": 669.52,
+        "lastSeen": 669.52,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          669.52
+        ]
+      }
+    ],
+    "duration": 708.904,
+    "samples": [
+      39.384,
+      118.151,
+      196.918,
+      275.685,
+      354.452,
+      433.219,
+      511.986,
+      590.753,
+      669.52,
+      708.871
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 9,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      39.384,
+      196.918,
+      354.452,
+      511.986,
+      669.52
+    ],
+    "checked": 186,
+    "passed": 186
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 13,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 709 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 10 text elements stay under it for 0.5 s or more, the smallest \"कविता 1 · Pavsa Aala\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "कविता 1 · Pavsa Aala",
+        "selector": "div.cgrid > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/blocks/contents.html",
+        "bbox": {
+          "x": 108.66,
+          "y": 582.33,
+          "width": 183.14,
+          "height": 22
+        },
+        "time": 13.018,
+        "times": [
+          13.018,
+          13.018,
+          13.018,
+          13.018,
+          13.018,
+          13.018,
+          13.018,
+          13.018,
+          13.018,
+          13.018
+        ],
+        "fontPx": 16.01,
+        "floorPx": 28,
+        "seconds": 16.569,
+        "elements": [
+          {
+            "selector": "div.cgrid > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 1 · Pavsa Aala",
+            "fontPx": 16.01,
+            "time": 13.018,
+            "seconds": 16.569
+          },
+          {
+            "selector": "div.cgrid > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 2 · Chiu Tai",
+            "fontPx": 16.01,
+            "time": 13.018,
+            "seconds": 16.569
+          },
+          {
+            "selector": "div.cgrid > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 3 · Chandoba",
+            "fontPx": 16.01,
+            "time": 13.018,
+            "seconds": 16.569
+          },
+          {
+            "selector": "div.cgrid > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 4 · Surya Dada",
+            "fontPx": 16.01,
+            "time": 13.018,
+            "seconds": 16.569
+          },
+          {
+            "selector": "div.cgrid > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 5 · Phulanchi Bag",
+            "fontPx": 16.01,
+            "time": 13.018,
+            "seconds": 16.569
+          },
+          {
+            "selector": "div.cgrid > div:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 6 · Majha Gaav",
+            "fontPx": 16.01,
+            "time": 13.018,
+            "seconds": 16.569
+          },
+          {
+            "selector": "div.cgrid > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 7 · Shalechi Ghanta",
+            "fontPx": 16.01,
+            "time": 13.018,
+            "seconds": 16.569
+          },
+          {
+            "selector": "div.cgrid > div:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 8 · Aai Chi Maya",
+            "fontPx": 16.01,
+            "time": 13.018,
+            "seconds": 16.569
+          },
+          {
+            "selector": "div.cgrid > div:nth-of-type(9) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 9 · Kheluya",
+            "fontPx": 16.01,
+            "time": 13.018,
+            "seconds": 16.569
+          },
+          {
+            "selector": "div.cgrid > div:nth-of-type(10) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 10 · Zop",
+            "fontPx": 16.05,
+            "time": 13.018,
+            "seconds": 16.569
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 44 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p00.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 52.073,
+        "times": [
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          40.238,
+          52.073,
+          52.073,
+          52.073,
+          52.073,
+          52.073,
+          52.073,
+          52.073,
+          52.073,
+          62.724,
+          62.724,
+          62.724,
+          72.192,
+          72.192,
+          72.192,
+          80.477
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 39.055,
+        "elements": [
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 52.073,
+            "seconds": 39.055
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "paus · बारिश · rain",
+            "fontPx": 16,
+            "time": 62.724,
+            "seconds": 28.404
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "hodi · नाव · boat",
+            "fontPx": 16,
+            "time": 62.724,
+            "seconds": 28.404
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "chhatri · छाता · umbrella",
+            "fontPx": 16,
+            "time": 62.724,
+            "seconds": 28.404
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 72.192,
+            "seconds": 18.936
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Ye re ye re pavsa, ye tu lavkar ye",
+            "fontPx": 17,
+            "time": 40.238,
+            "seconds": 34.321
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Kagdi hodi karun, panyat sodu ye",
+            "fontPx": 17,
+            "time": 40.238,
+            "seconds": 34.321
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Chhatri gheun nachu, thand vara ye",
+            "fontPx": 17,
+            "time": 40.238,
+            "seconds": 34.321
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Pavsa aala, sagle anandi ye",
+            "fontPx": 17,
+            "time": 52.073,
+            "seconds": 22.486
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 80.477,
+            "seconds": 10.651
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 1",
+            "fontPx": 22,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Pavsa Aala · Rain",
+            "fontPx": 23,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "बारिश आओ, जल्दी आओ। कागज़ की नाव बनाकर पानी में छोड़ें। छाता लेकर नाचें। बारिश आई, सब खुश हैं।",
+            "fontPx": 23,
+            "time": 52.073,
+            "seconds": 39.055
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "1 / 10",
+            "fontPx": 24,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "पावसा",
+            "fontPx": 26,
+            "time": 72.192,
+            "seconds": 18.936
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "सूर्य",
+            "fontPx": 26,
+            "time": 72.192,
+            "seconds": 18.936
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "ये",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "रे",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "ये",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "रे",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "पावसा,",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(6)",
+            "text": "ये",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#w0_6",
+            "text": "तू",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#w0_7",
+            "text": "लवकर",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#w0_8",
+            "text": "ये",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "कागदी",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "होडी",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "करून,",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "पाण्यात",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "सोडू",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(6)",
+            "text": "ये",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "छत्री",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "घेऊन",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "नाचू,",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "थंड",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "वारा",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(6)",
+            "text": "ये",
+            "fontPx": 27,
+            "time": 40.238,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "पावसा",
+            "fontPx": 27,
+            "time": 52.073,
+            "seconds": 39.055
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "आला,",
+            "fontPx": 27,
+            "time": 52.073,
+            "seconds": 39.055
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "सगळे",
+            "fontPx": 27,
+            "time": 52.073,
+            "seconds": 39.055
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "आनंदी",
+            "fontPx": 27,
+            "time": 52.073,
+            "seconds": 39.055
+          },
+          {
+            "selector": "#scene-p00 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "ये",
+            "fontPx": 27,
+            "time": 52.073,
+            "seconds": 39.055
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 39 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p01.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 118.348,
+        "times": [
+          97.045,
+          97.045,
+          97.045,
+          97.045,
+          97.045,
+          97.045,
+          97.045,
+          97.045,
+          97.045,
+          97.045,
+          97.045,
+          97.045,
+          104.146,
+          104.146,
+          104.146,
+          104.146,
+          104.146,
+          104.146,
+          111.247,
+          111.247,
+          111.247,
+          111.247,
+          111.247,
+          111.247,
+          111.247,
+          111.247,
+          111.247,
+          111.247,
+          111.247,
+          111.247,
+          118.348,
+          118.348,
+          130.183,
+          130.183,
+          130.183,
+          142.017,
+          142.017,
+          142.017,
+          147.935
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 43.789,
+        "elements": [
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 118.348,
+            "seconds": 43.789
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "chiu · चिड़िया · sparrow",
+            "fontPx": 16,
+            "time": 130.183,
+            "seconds": 31.954
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "dana · दाना · grain",
+            "fontPx": 16,
+            "time": 130.183,
+            "seconds": 31.954
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "gane · गाना · song",
+            "fontPx": 16,
+            "time": 130.183,
+            "seconds": 31.954
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 142.017,
+            "seconds": 20.12
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Chiu tai chiu tai, sakali uthli",
+            "fontPx": 17,
+            "time": 97.045,
+            "seconds": 47.339
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "God gane gayli, dana tipavli",
+            "fontPx": 17,
+            "time": 104.146,
+            "seconds": 40.238
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Chiv chiv karun, mulanna bolavli",
+            "fontPx": 17,
+            "time": 111.247,
+            "seconds": 33.137
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Chiu taichi goshta, saglyanna avadli",
+            "fontPx": 17,
+            "time": 111.247,
+            "seconds": 33.137
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 147.935,
+            "seconds": 14.202
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 2",
+            "fontPx": 22,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Chiu Tai · Sparrow",
+            "fontPx": 23,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "चिड़िया सुबह उठी। मीठा गाना गाया, दाना चुगा। चिव-चिव करके बच्चों को बुलाया। सबको उसकी कहानी अच्छी लगी।",
+            "fontPx": 23,
+            "time": 118.348,
+            "seconds": 43.789
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "2 / 10",
+            "fontPx": 24,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "चिऊ ताई",
+            "fontPx": 26,
+            "time": 142.017,
+            "seconds": 20.12
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "माऊ मांजर",
+            "fontPx": 26,
+            "time": 142.017,
+            "seconds": 20.12
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चिऊ",
+            "fontPx": 27,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "ताई",
+            "fontPx": 27,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "चिऊ",
+            "fontPx": 27,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "ताई,",
+            "fontPx": 27,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "सकाळी",
+            "fontPx": 27,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(6)",
+            "text": "उठली",
+            "fontPx": 27,
+            "time": 97.045,
+            "seconds": 65.092
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "गोड",
+            "fontPx": 27,
+            "time": 104.146,
+            "seconds": 57.991
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "गाणे",
+            "fontPx": 27,
+            "time": 104.146,
+            "seconds": 57.991
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "गायली,",
+            "fontPx": 27,
+            "time": 104.146,
+            "seconds": 57.991
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "दाणा",
+            "fontPx": 27,
+            "time": 104.146,
+            "seconds": 57.991
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "टिपवली",
+            "fontPx": 27,
+            "time": 104.146,
+            "seconds": 57.991
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चिव",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "चिव",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "करून,",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "मुलांना",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "बोलावली",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चिऊ",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "ताईची",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "गोष्ट,",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "सगळ्यांना",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          },
+          {
+            "selector": "#scene-p01 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "आवडली",
+            "fontPx": 27,
+            "time": 111.247,
+            "seconds": 50.89
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 34 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p02.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 184.623,
+        "times": [
+          165.687,
+          165.687,
+          165.687,
+          165.687,
+          165.687,
+          165.687,
+          165.687,
+          165.687,
+          165.687,
+          165.687,
+          170.421,
+          170.421,
+          170.421,
+          170.421,
+          170.421,
+          175.155,
+          175.155,
+          175.155,
+          175.155,
+          175.155,
+          179.889,
+          179.889,
+          179.889,
+          179.889,
+          179.889,
+          184.623,
+          184.623,
+          198.824,
+          198.824,
+          198.824,
+          203.558,
+          203.558,
+          203.558,
+          213.026
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 44.972,
+        "elements": [
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 184.623,
+            "seconds": 44.972
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "chandoba · चंदा मामा · moon",
+            "fontPx": 16,
+            "time": 198.824,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "chandani · चाँदनी · moonlight",
+            "fontPx": 16,
+            "time": 198.824,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "swapna · सपना · dream",
+            "fontPx": 16,
+            "time": 198.824,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 203.558,
+            "seconds": 26.037
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 165.687,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 165.687,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Chandoba chandoba, aakashi hasto",
+            "fontPx": 17,
+            "time": 165.687,
+            "seconds": 44.972
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Chandanya gheun, ratri prakashto",
+            "fontPx": 17,
+            "time": 170.421,
+            "seconds": 40.238
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Chiula zopavto, swapna dakhavto",
+            "fontPx": 17,
+            "time": 175.155,
+            "seconds": 35.504
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Chandoba mala, khup avadato",
+            "fontPx": 17,
+            "time": 179.889,
+            "seconds": 30.77
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 213.026,
+            "seconds": 16.569
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 3",
+            "fontPx": 22,
+            "time": 165.687,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Chandoba · Moon",
+            "fontPx": 23,
+            "time": 165.687,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "चंदा मामा आकाश में हँसते हैं। तारों के साथ रात में चमकते हैं। चिड़िया को सुलाते हैं, सपना दिखाते हैं।",
+            "fontPx": 23,
+            "time": 184.623,
+            "seconds": 44.972
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "3 / 10",
+            "fontPx": 24,
+            "time": 165.687,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "चांदोबा",
+            "fontPx": 26,
+            "time": 203.558,
+            "seconds": 26.037
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "सूर्य",
+            "fontPx": 26,
+            "time": 203.558,
+            "seconds": 26.037
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चांदोबा",
+            "fontPx": 27,
+            "time": 165.687,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "चांदोबा,",
+            "fontPx": 27,
+            "time": 165.687,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "आकाशी",
+            "fontPx": 27,
+            "time": 165.687,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "हसतो",
+            "fontPx": 27,
+            "time": 165.687,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चांदण्या",
+            "fontPx": 27,
+            "time": 170.421,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "घेऊन,",
+            "fontPx": 27,
+            "time": 170.421,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "रात्री",
+            "fontPx": 27,
+            "time": 170.421,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "प्रकाशतो",
+            "fontPx": 27,
+            "time": 170.421,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चिऊला",
+            "fontPx": 27,
+            "time": 175.155,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "झोपवतो,",
+            "fontPx": 27,
+            "time": 175.155,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "स्वप्न",
+            "fontPx": 27,
+            "time": 175.155,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "दाखवतो",
+            "fontPx": 27,
+            "time": 175.155,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चांदोबा",
+            "fontPx": 27,
+            "time": 179.889,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "मला,",
+            "fontPx": 27,
+            "time": 179.889,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "खूप",
+            "fontPx": 27,
+            "time": 179.889,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#scene-p02 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "आवडतो",
+            "fontPx": 27,
+            "time": 179.889,
+            "seconds": 49.706
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 41 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p03.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 250.898,
+        "times": [
+          231.962,
+          231.962,
+          231.962,
+          231.962,
+          231.962,
+          231.962,
+          231.962,
+          231.962,
+          231.962,
+          231.962,
+          231.962,
+          236.696,
+          236.696,
+          236.696,
+          236.696,
+          236.696,
+          236.696,
+          236.696,
+          236.696,
+          241.43,
+          241.43,
+          241.43,
+          241.43,
+          241.43,
+          241.43,
+          246.164,
+          246.164,
+          246.164,
+          246.164,
+          246.164,
+          246.164,
+          246.164,
+          250.898,
+          250.898,
+          265.099,
+          265.099,
+          265.099,
+          269.833,
+          269.833,
+          269.833,
+          279.301
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 44.972,
+        "elements": [
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 250.898,
+            "seconds": 44.972
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "surya · सूरज · sun",
+            "fontPx": 16,
+            "time": 265.099,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "kiran · किरण · ray",
+            "fontPx": 16,
+            "time": 265.099,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "pakshi · पक्षी · bird",
+            "fontPx": 16,
+            "time": 265.099,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 269.833,
+            "seconds": 26.037
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Surya dada uthla, purvela hasla",
+            "fontPx": 17,
+            "time": 231.962,
+            "seconds": 44.972
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Sagle jag jage zhale, pakshi gau lagla",
+            "fontPx": 17,
+            "time": 236.696,
+            "seconds": 40.238
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Kiran gheun aala, andhar palala",
+            "fontPx": 17,
+            "time": 241.43,
+            "seconds": 35.504
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Surya dada, tu khup chhan aahes",
+            "fontPx": 17,
+            "time": 246.164,
+            "seconds": 30.77
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 279.301,
+            "seconds": 16.569
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 4",
+            "fontPx": 22,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Surya Dada · Sun",
+            "fontPx": 23,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "सूरज दादा उठे, पूर्व में हँसे। सारी दुनिया जाग गई, पक्षी गाने लगे। किरण लाए, अँधेरा भाग गया।",
+            "fontPx": 23,
+            "time": 250.898,
+            "seconds": 44.972
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "4 / 10",
+            "fontPx": 24,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "सूर्या",
+            "fontPx": 26,
+            "time": 269.833,
+            "seconds": 26.037
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "चांदोबा",
+            "fontPx": 26,
+            "time": 269.833,
+            "seconds": 26.037
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "सूर्या",
+            "fontPx": 27,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दादा",
+            "fontPx": 27,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "उठला,",
+            "fontPx": 27,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "पूर्वेला",
+            "fontPx": 27,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "हसला",
+            "fontPx": 27,
+            "time": 231.962,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "सगळे",
+            "fontPx": 27,
+            "time": 236.696,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "जग",
+            "fontPx": 27,
+            "time": 236.696,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "जागे",
+            "fontPx": 27,
+            "time": 236.696,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "झाले,",
+            "fontPx": 27,
+            "time": 236.696,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "पक्षी",
+            "fontPx": 27,
+            "time": 236.696,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(6)",
+            "text": "गाऊ",
+            "fontPx": 27,
+            "time": 236.696,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#w1_6",
+            "text": "लागला",
+            "fontPx": 27,
+            "time": 236.696,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "किरण",
+            "fontPx": 27,
+            "time": 241.43,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "घेऊन",
+            "fontPx": 27,
+            "time": 241.43,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "आला,",
+            "fontPx": 27,
+            "time": 241.43,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "अंधार",
+            "fontPx": 27,
+            "time": 241.43,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "पळाला",
+            "fontPx": 27,
+            "time": 241.43,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "सूर्या",
+            "fontPx": 27,
+            "time": 246.164,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "दादा,",
+            "fontPx": 27,
+            "time": 246.164,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "तू",
+            "fontPx": 27,
+            "time": 246.164,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "खूप",
+            "fontPx": 27,
+            "time": 246.164,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#scene-p03 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "छान",
+            "fontPx": 27,
+            "time": 246.164,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#w3_5",
+            "text": "आहेस",
+            "fontPx": 27,
+            "time": 246.164,
+            "seconds": 49.706
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 34 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p04.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 317.172,
+        "times": [
+          298.237,
+          298.237,
+          298.237,
+          298.237,
+          298.237,
+          298.237,
+          298.237,
+          298.237,
+          298.237,
+          302.971,
+          302.971,
+          302.971,
+          302.971,
+          302.971,
+          302.971,
+          307.705,
+          307.705,
+          307.705,
+          307.705,
+          307.705,
+          312.438,
+          312.438,
+          312.438,
+          312.438,
+          312.438,
+          317.172,
+          317.172,
+          331.374,
+          331.374,
+          331.374,
+          340.842,
+          340.842,
+          340.842,
+          345.576
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 48.523,
+        "elements": [
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 317.172,
+            "seconds": 48.523
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "phool · फूल · flower",
+            "fontPx": 16,
+            "time": 331.374,
+            "seconds": 34.321
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "bag · बाग · garden",
+            "fontPx": 16,
+            "time": 331.374,
+            "seconds": 34.321
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "phulpakharu · तितली · butterfly",
+            "fontPx": 16,
+            "time": 331.374,
+            "seconds": 34.321
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 340.842,
+            "seconds": 24.853
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 298.237,
+            "seconds": 67.458
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 298.237,
+            "seconds": 67.458
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Phulanchi bag, rangberangi",
+            "fontPx": 17,
+            "time": 298.237,
+            "seconds": 44.972
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Lal pivla gulabi, sugandhachi duniya",
+            "fontPx": 17,
+            "time": 302.971,
+            "seconds": 40.238
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Phulpakharu yetat, madh khayla",
+            "fontPx": 17,
+            "time": 307.705,
+            "seconds": 35.504
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Baget khelu, hasu nachuya",
+            "fontPx": 17,
+            "time": 312.438,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 345.576,
+            "seconds": 20.119
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 5",
+            "fontPx": 22,
+            "time": 298.237,
+            "seconds": 67.458
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Phulanchi Bag · Flower Garden",
+            "fontPx": 23,
+            "time": 298.237,
+            "seconds": 67.458
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "फूलों की बाग रंग-बिरंगी है। लाल पीला गुलाबी, खुशबू की दुनिया। तितलियाँ आती हैं, शहद खाने। बाग में खेलें, हँसें नाचें।",
+            "fontPx": 23,
+            "time": 317.172,
+            "seconds": 48.523
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "5 / 10",
+            "fontPx": 24,
+            "time": 298.237,
+            "seconds": 67.458
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "फुलांची",
+            "fontPx": 26,
+            "time": 340.842,
+            "seconds": 24.853
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "पावसाची",
+            "fontPx": 26,
+            "time": 340.842,
+            "seconds": 24.853
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "फुलांची",
+            "fontPx": 27,
+            "time": 298.237,
+            "seconds": 67.458
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "बाग,",
+            "fontPx": 27,
+            "time": 298.237,
+            "seconds": 67.458
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "रंगबेरंगी",
+            "fontPx": 27,
+            "time": 298.237,
+            "seconds": 67.458
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "लाल",
+            "fontPx": 27,
+            "time": 302.971,
+            "seconds": 62.724
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "पिवळा",
+            "fontPx": 27,
+            "time": 302.971,
+            "seconds": 62.724
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "गुलाबी,",
+            "fontPx": 27,
+            "time": 302.971,
+            "seconds": 62.724
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "सुगंधाची",
+            "fontPx": 27,
+            "time": 302.971,
+            "seconds": 62.724
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "दुनिया",
+            "fontPx": 27,
+            "time": 302.971,
+            "seconds": 62.724
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "फुलपाखरू",
+            "fontPx": 27,
+            "time": 307.705,
+            "seconds": 57.99
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "येतात,",
+            "fontPx": 27,
+            "time": 307.705,
+            "seconds": 57.99
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "मध",
+            "fontPx": 27,
+            "time": 307.705,
+            "seconds": 57.99
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "खायला",
+            "fontPx": 27,
+            "time": 307.705,
+            "seconds": 57.99
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "बागेत",
+            "fontPx": 27,
+            "time": 312.438,
+            "seconds": 53.257
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "खेळू,",
+            "fontPx": 27,
+            "time": 312.438,
+            "seconds": 53.257
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "हसू",
+            "fontPx": 27,
+            "time": 312.438,
+            "seconds": 53.257
+          },
+          {
+            "selector": "#scene-p04 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "नाचूया",
+            "fontPx": 27,
+            "time": 312.438,
+            "seconds": 53.257
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 36 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p05.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 384.631,
+        "times": [
+          366.879,
+          366.879,
+          366.879,
+          366.879,
+          366.879,
+          366.879,
+          366.879,
+          366.879,
+          366.879,
+          366.879,
+          366.879,
+          370.429,
+          370.429,
+          370.429,
+          370.429,
+          370.429,
+          373.979,
+          373.979,
+          373.979,
+          373.979,
+          373.979,
+          377.53,
+          377.53,
+          377.53,
+          377.53,
+          377.53,
+          377.53,
+          384.631,
+          384.631,
+          398.832,
+          398.832,
+          398.832,
+          405.933,
+          405.933,
+          405.933,
+          409.484
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 41.422,
+        "elements": [
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 384.631,
+            "seconds": 41.422
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "gaav · गाँव · village",
+            "fontPx": 16,
+            "time": 398.832,
+            "seconds": 27.221
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "aamba · आम · mango",
+            "fontPx": 16,
+            "time": 398.832,
+            "seconds": 27.221
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "mandir · मंदिर · temple",
+            "fontPx": 16,
+            "time": 398.832,
+            "seconds": 27.221
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 405.933,
+            "seconds": 20.12
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Majha gaav sundar, hirav gaar",
+            "fontPx": 17,
+            "time": 366.879,
+            "seconds": 41.421
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Aambyacha zhad, mandir javal",
+            "fontPx": 17,
+            "time": 370.429,
+            "seconds": 37.871
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Shalet mitra, gharat Aai",
+            "fontPx": 17,
+            "time": 373.979,
+            "seconds": 34.321
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Majhya gaavat, khup majja aai",
+            "fontPx": 17,
+            "time": 377.53,
+            "seconds": 30.77
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 409.484,
+            "seconds": 16.569
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 6",
+            "fontPx": 22,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Majha Gaav · My Village",
+            "fontPx": 23,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "मेरा गाँव सुंदर, हरा-भरा है। आम का पेड़, मंदिर पास है। स्कूल में दोस्त, घर में माँ। मेरे गाँव में खूब मज़ा है।",
+            "fontPx": 23,
+            "time": 384.631,
+            "seconds": 41.422
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "6 / 10",
+            "fontPx": 24,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "गाव",
+            "fontPx": 26,
+            "time": 405.933,
+            "seconds": 20.12
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "शाळा",
+            "fontPx": 26,
+            "time": 405.933,
+            "seconds": 20.12
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "माझं",
+            "fontPx": 27,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "गाव",
+            "fontPx": 27,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "सुंदर,",
+            "fontPx": 27,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "हिरवं",
+            "fontPx": 27,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "गार",
+            "fontPx": 27,
+            "time": 366.879,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "आंब्याचं",
+            "fontPx": 27,
+            "time": 370.429,
+            "seconds": 55.624
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "झाड,",
+            "fontPx": 27,
+            "time": 370.429,
+            "seconds": 55.624
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "मंदिर",
+            "fontPx": 27,
+            "time": 370.429,
+            "seconds": 55.624
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "जवळ",
+            "fontPx": 27,
+            "time": 370.429,
+            "seconds": 55.624
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "शाळेत",
+            "fontPx": 27,
+            "time": 373.979,
+            "seconds": 52.074
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "मित्र,",
+            "fontPx": 27,
+            "time": 373.979,
+            "seconds": 52.074
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "घरात",
+            "fontPx": 27,
+            "time": 373.979,
+            "seconds": 52.074
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "आई",
+            "fontPx": 27,
+            "time": 373.979,
+            "seconds": 52.074
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "माझ्या",
+            "fontPx": 27,
+            "time": 377.53,
+            "seconds": 48.523
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "गावात,",
+            "fontPx": 27,
+            "time": 377.53,
+            "seconds": 48.523
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "खूप",
+            "fontPx": 27,
+            "time": 377.53,
+            "seconds": 48.523
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "मज्जा",
+            "fontPx": 27,
+            "time": 377.53,
+            "seconds": 48.523
+          },
+          {
+            "selector": "#scene-p05 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "आई",
+            "fontPx": 27,
+            "time": 377.53,
+            "seconds": 48.523
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 37 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p06.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 448.539,
+        "times": [
+          427.236,
+          427.236,
+          427.236,
+          427.236,
+          430.786,
+          430.786,
+          430.786,
+          430.786,
+          430.786,
+          430.786,
+          430.786,
+          434.337,
+          434.337,
+          434.337,
+          434.337,
+          434.337,
+          434.337,
+          437.887,
+          437.887,
+          437.887,
+          437.887,
+          437.887,
+          441.438,
+          441.438,
+          441.438,
+          441.438,
+          441.438,
+          441.438,
+          448.539,
+          448.539,
+          462.74,
+          462.74,
+          462.74,
+          469.841,
+          469.841,
+          469.841,
+          476.942
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 44.972,
+        "elements": [
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 448.539,
+            "seconds": 44.972
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "shala · स्कूल · school",
+            "fontPx": 16,
+            "time": 462.74,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "ghanta · घंटी · bell",
+            "fontPx": 16,
+            "time": 462.74,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "bai · टीचर · teacher",
+            "fontPx": 16,
+            "time": 462.74,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 469.841,
+            "seconds": 23.67
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 427.236,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 427.236,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Shalechi ghanta, tin tin vajli",
+            "fontPx": 17,
+            "time": 430.786,
+            "seconds": 44.973
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Mule dhavat aali, ranget basli",
+            "fontPx": 17,
+            "time": 434.337,
+            "seconds": 41.422
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Bai shikavtat, gane mhanatat",
+            "fontPx": 17,
+            "time": 437.887,
+            "seconds": 37.872
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Shala mhanje, dusre ghar aamche",
+            "fontPx": 17,
+            "time": 441.438,
+            "seconds": 34.321
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 476.942,
+            "seconds": 16.569
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 7",
+            "fontPx": 22,
+            "time": 427.236,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Shalechi Ghanta · School Bell",
+            "fontPx": 23,
+            "time": 430.786,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "स्कूल की घंटी टिन-टिन बजी। बच्चे दौड़कर आए, कतार में बैठे। टीचर पढ़ाती हैं, गाना गाती हैं। स्कूल हमारा दूसरा घर है।",
+            "fontPx": 23,
+            "time": 448.539,
+            "seconds": 44.972
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "7 / 10",
+            "fontPx": 24,
+            "time": 427.236,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "घंटा",
+            "fontPx": 26,
+            "time": 469.841,
+            "seconds": 23.67
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "चिऊ",
+            "fontPx": 26,
+            "time": 469.841,
+            "seconds": 23.67
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "शाळेची",
+            "fontPx": 27,
+            "time": 430.786,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "घंटा,",
+            "fontPx": 27,
+            "time": 430.786,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "टिन",
+            "fontPx": 27,
+            "time": 430.786,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "टिन",
+            "fontPx": 27,
+            "time": 430.786,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "वाजली",
+            "fontPx": 27,
+            "time": 430.786,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "मुले",
+            "fontPx": 27,
+            "time": 434.337,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "धावत",
+            "fontPx": 27,
+            "time": 434.337,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "आली,",
+            "fontPx": 27,
+            "time": 434.337,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "रांगेत",
+            "fontPx": 27,
+            "time": 434.337,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "बसली",
+            "fontPx": 27,
+            "time": 434.337,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "बाई",
+            "fontPx": 27,
+            "time": 437.887,
+            "seconds": 55.624
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "शिकवतात,",
+            "fontPx": 27,
+            "time": 437.887,
+            "seconds": 55.624
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "गाणे",
+            "fontPx": 27,
+            "time": 437.887,
+            "seconds": 55.624
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "म्हणतात",
+            "fontPx": 27,
+            "time": 437.887,
+            "seconds": 55.624
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "शाळा",
+            "fontPx": 27,
+            "time": 441.438,
+            "seconds": 52.073
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "म्हणजे,",
+            "fontPx": 27,
+            "time": 441.438,
+            "seconds": 52.073
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "दुसरे",
+            "fontPx": 27,
+            "time": 441.438,
+            "seconds": 52.073
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "घर",
+            "fontPx": 27,
+            "time": 441.438,
+            "seconds": 52.073
+          },
+          {
+            "selector": "#scene-p06 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "आमचे",
+            "fontPx": 27,
+            "time": 441.438,
+            "seconds": 52.073
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 36 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p07.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 512.446,
+        "times": [
+          494.694,
+          494.694,
+          494.694,
+          494.694,
+          498.245,
+          498.245,
+          498.245,
+          498.245,
+          498.245,
+          498.245,
+          500.612,
+          500.612,
+          500.612,
+          500.612,
+          500.612,
+          502.979,
+          502.979,
+          502.979,
+          502.979,
+          502.979,
+          502.979,
+          507.713,
+          507.713,
+          507.713,
+          507.713,
+          507.713,
+          507.713,
+          512.446,
+          512.446,
+          526.648,
+          526.648,
+          526.648,
+          533.749,
+          533.749,
+          533.749,
+          540.85
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 44.973,
+        "elements": [
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 512.446,
+            "seconds": 44.973
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "aai · माँ · mother",
+            "fontPx": 16,
+            "time": 526.648,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "maya · ममता · love",
+            "fontPx": 16,
+            "time": 526.648,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "goshta · कहानी · story",
+            "fontPx": 16,
+            "time": 526.648,
+            "seconds": 30.771
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 533.749,
+            "seconds": 23.67
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 494.694,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 494.694,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Aaichi maya, god god",
+            "fontPx": 17,
+            "time": 498.245,
+            "seconds": 42.605
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Aaicha haat, mau mau",
+            "fontPx": 17,
+            "time": 500.612,
+            "seconds": 40.238
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Aai sangte goshta, zop yeto",
+            "fontPx": 17,
+            "time": 502.979,
+            "seconds": 37.871
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Aai mhanje, majha jag saara",
+            "fontPx": 17,
+            "time": 507.713,
+            "seconds": 33.137
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 540.85,
+            "seconds": 16.569
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 8",
+            "fontPx": 22,
+            "time": 494.694,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Aai Chi Maya · Mother's Love",
+            "fontPx": 23,
+            "time": 498.245,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "माँ की ममता मीठी-मीठी है। माँ का हाथ नरम-नरम है। माँ कहानी सुनाती है, नींद आती है। माँ ही मेरा सारा संसार है।",
+            "fontPx": 23,
+            "time": 512.446,
+            "seconds": 44.973
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "8 / 10",
+            "fontPx": 24,
+            "time": 494.694,
+            "seconds": 62.725
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "आई",
+            "fontPx": 26,
+            "time": 533.749,
+            "seconds": 23.67
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "आजी",
+            "fontPx": 26,
+            "time": 533.749,
+            "seconds": 23.67
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "आईची",
+            "fontPx": 27,
+            "time": 498.245,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "माया,",
+            "fontPx": 27,
+            "time": 498.245,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "गोड",
+            "fontPx": 27,
+            "time": 498.245,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "गोड",
+            "fontPx": 27,
+            "time": 498.245,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "आईचा",
+            "fontPx": 27,
+            "time": 500.612,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "हात,",
+            "fontPx": 27,
+            "time": 500.612,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "मऊ",
+            "fontPx": 27,
+            "time": 500.612,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "मऊ",
+            "fontPx": 27,
+            "time": 500.612,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "आई",
+            "fontPx": 27,
+            "time": 502.979,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "सांगते",
+            "fontPx": 27,
+            "time": 502.979,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "गोष्ट,",
+            "fontPx": 27,
+            "time": 502.979,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "झोप",
+            "fontPx": 27,
+            "time": 502.979,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "येतो",
+            "fontPx": 27,
+            "time": 502.979,
+            "seconds": 54.44
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "आई",
+            "fontPx": 27,
+            "time": 507.713,
+            "seconds": 42.605
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "म्हणजे,",
+            "fontPx": 27,
+            "time": 507.713,
+            "seconds": 42.605
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "माझं",
+            "fontPx": 27,
+            "time": 507.713,
+            "seconds": 42.605
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "जग",
+            "fontPx": 27,
+            "time": 507.713,
+            "seconds": 42.605
+          },
+          {
+            "selector": "#scene-p07 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "सारं",
+            "fontPx": 27,
+            "time": 507.713,
+            "seconds": 42.605
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 37 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p08.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 576.354,
+        "times": [
+          557.419,
+          557.419,
+          557.419,
+          557.419,
+          557.419,
+          557.419,
+          557.419,
+          557.419,
+          557.419,
+          557.419,
+          557.419,
+          562.153,
+          562.153,
+          562.153,
+          562.153,
+          562.153,
+          562.153,
+          566.887,
+          566.887,
+          566.887,
+          566.887,
+          566.887,
+          566.887,
+          571.62,
+          571.62,
+          571.62,
+          571.62,
+          571.62,
+          576.354,
+          576.354,
+          592.923,
+          592.923,
+          592.923,
+          600.024,
+          600.024,
+          600.024,
+          604.758
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 49.707,
+        "elements": [
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 576.354,
+            "seconds": 49.707
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "khel · खेल · play",
+            "fontPx": 16,
+            "time": 592.923,
+            "seconds": 33.138
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "chendu · गेंद · ball",
+            "fontPx": 16,
+            "time": 592.923,
+            "seconds": 33.138
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "patang · पतंग · kite",
+            "fontPx": 16,
+            "time": 592.923,
+            "seconds": 33.138
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 600.024,
+            "seconds": 26.037
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Chala chala kheluya, maidanat jauya",
+            "fontPx": 17,
+            "time": 557.419,
+            "seconds": 47.339
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Chendu gheun dhavu, patang udavuya",
+            "fontPx": 17,
+            "time": 562.153,
+            "seconds": 42.605
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Jinklo harlo tari, hasat rahuya",
+            "fontPx": 17,
+            "time": 566.887,
+            "seconds": 37.871
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Khel mhanje, maitrichi duniya",
+            "fontPx": 17,
+            "time": 571.62,
+            "seconds": 33.138
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 604.758,
+            "seconds": 21.303
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 9",
+            "fontPx": 22,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Kheluya · Let's Play",
+            "fontPx": 23,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "चलो चलो खेलें, मैदान में चलें। गेंद लेकर दौड़ें, पतंग उड़ाएँ। जीते हारे फिर भी हँसते रहें। खेल दोस्ती की दुनिया है।",
+            "fontPx": 23,
+            "time": 576.354,
+            "seconds": 49.707
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "9 / 10",
+            "fontPx": 24,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "खेळूया",
+            "fontPx": 26,
+            "time": 600.024,
+            "seconds": 26.037
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "झोपूया",
+            "fontPx": 26,
+            "time": 600.024,
+            "seconds": 26.037
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चला",
+            "fontPx": 27,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "चला",
+            "fontPx": 27,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "खेळूया,",
+            "fontPx": 27,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "मैदानात",
+            "fontPx": 27,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "जाऊया",
+            "fontPx": 27,
+            "time": 557.419,
+            "seconds": 68.642
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चेंडू",
+            "fontPx": 27,
+            "time": 562.153,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "घेऊन",
+            "fontPx": 27,
+            "time": 562.153,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "धावू,",
+            "fontPx": 27,
+            "time": 562.153,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "पतंग",
+            "fontPx": 27,
+            "time": 562.153,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "उडवूया",
+            "fontPx": 27,
+            "time": 562.153,
+            "seconds": 63.908
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "जिंकलो",
+            "fontPx": 27,
+            "time": 566.887,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "हरलो",
+            "fontPx": 27,
+            "time": 566.887,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "तरी,",
+            "fontPx": 27,
+            "time": 566.887,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "हसत",
+            "fontPx": 27,
+            "time": 566.887,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "राहूया",
+            "fontPx": 27,
+            "time": 566.887,
+            "seconds": 59.174
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "खेळ",
+            "fontPx": 27,
+            "time": 571.62,
+            "seconds": 54.441
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "म्हणजे,",
+            "fontPx": 27,
+            "time": 571.62,
+            "seconds": 54.441
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "मैत्रीची",
+            "fontPx": 27,
+            "time": 571.62,
+            "seconds": 54.441
+          },
+          {
+            "selector": "#scene-p08 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "दुनिया",
+            "fontPx": 27,
+            "time": 571.62,
+            "seconds": 54.441
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 38 text elements stay under it for 0.5 s or more, the smallest \"हिंदी अर्थ · Hindi meaning\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "हिंदी अर्थ · Hindi meaning",
+        "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cards/p09.html",
+        "bbox": {
+          "x": 1178,
+          "y": 626.68,
+          "width": 254.63,
+          "height": 22
+        },
+        "time": 642.629,
+        "times": [
+          626.06,
+          626.06,
+          626.06,
+          626.06,
+          626.06,
+          626.06,
+          626.06,
+          626.06,
+          626.06,
+          626.06,
+          630.794,
+          630.794,
+          630.794,
+          630.794,
+          630.794,
+          630.794,
+          635.528,
+          635.528,
+          635.528,
+          635.528,
+          635.528,
+          635.528,
+          635.528,
+          640.262,
+          640.262,
+          640.262,
+          640.262,
+          640.262,
+          640.262,
+          642.629,
+          642.629,
+          659.198,
+          659.198,
+          659.198,
+          666.299,
+          666.299,
+          666.299,
+          672.216
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 49.706,
+        "elements": [
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "हिंदी अर्थ · Hindi meaning",
+            "fontPx": 16,
+            "time": 642.629,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "zop · नींद · sleep",
+            "fontPx": 16,
+            "time": 659.198,
+            "seconds": 33.137
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "swapna · सपना · dream",
+            "fontPx": 16,
+            "time": 659.198,
+            "seconds": 33.137
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "gane · गाना · song",
+            "fontPx": 16,
+            "time": 659.198,
+            "seconds": 33.137
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "शब्द शोधा · Fill the blank",
+            "fontPx": 16,
+            "time": 666.299,
+            "seconds": 26.036
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Learn Marathi",
+            "fontPx": 17,
+            "time": 626.06,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "म्हणूया · Sing along",
+            "fontPx": 17,
+            "time": 626.06,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Zop aali, chandoba hasla",
+            "fontPx": 17,
+            "time": 626.06,
+            "seconds": 47.34
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Aaine gane gayle, swapna aale",
+            "fontPx": 17,
+            "time": 630.794,
+            "seconds": 42.606
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Chiu pan zopali, phool pan zople",
+            "fontPx": 17,
+            "time": 635.528,
+            "seconds": 37.872
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "Good night, udya parat kheluya",
+            "fontPx": 17,
+            "time": 640.262,
+            "seconds": 33.138
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "पुन्हा म्हणूया · Again!",
+            "fontPx": 19,
+            "time": 672.216,
+            "seconds": 20.119
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "कविता · POEM 10",
+            "fontPx": 22,
+            "time": 626.06,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Zop · Sleep",
+            "fontPx": 23,
+            "time": 626.06,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "नींद आई, चंदा हँसा। माँ ने गाना गाया, सपना आया। चिड़िया भी सो गई, फूल भी सो गया। गुड नाइट, कल फिर खेलेंगे।",
+            "fontPx": 23,
+            "time": 642.629,
+            "seconds": 49.706
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "10 / 10",
+            "fontPx": 24,
+            "time": 626.06,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "झोप",
+            "fontPx": 26,
+            "time": 666.299,
+            "seconds": 26.036
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "शाळा",
+            "fontPx": 26,
+            "time": 666.299,
+            "seconds": 26.036
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "झोप",
+            "fontPx": 27,
+            "time": 626.06,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "आली,",
+            "fontPx": 27,
+            "time": 626.06,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "चांदोबा",
+            "fontPx": 27,
+            "time": 626.06,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "हसला",
+            "fontPx": 27,
+            "time": 626.06,
+            "seconds": 66.275
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "आईने",
+            "fontPx": 27,
+            "time": 630.794,
+            "seconds": 61.541
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "गाणे",
+            "fontPx": 27,
+            "time": 630.794,
+            "seconds": 61.541
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "गायले,",
+            "fontPx": 27,
+            "time": 630.794,
+            "seconds": 61.541
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "स्वप्न",
+            "fontPx": 27,
+            "time": 630.794,
+            "seconds": 61.541
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "आले",
+            "fontPx": 27,
+            "time": 630.794,
+            "seconds": 61.541
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "चिऊ",
+            "fontPx": 27,
+            "time": 635.528,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "पण",
+            "fontPx": 27,
+            "time": 635.528,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "झोपली,",
+            "fontPx": 27,
+            "time": 635.528,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "फूल",
+            "fontPx": 27,
+            "time": 635.528,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "पण",
+            "fontPx": 27,
+            "time": 635.528,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(6)",
+            "text": "झोपले",
+            "fontPx": 27,
+            "time": 635.528,
+            "seconds": 56.807
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "गुड",
+            "fontPx": 27,
+            "time": 640.262,
+            "seconds": 52.073
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "नाईट,",
+            "fontPx": 27,
+            "time": 640.262,
+            "seconds": 52.073
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "उद्या",
+            "fontPx": 27,
+            "time": 640.262,
+            "seconds": 52.073
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "परत",
+            "fontPx": 27,
+            "time": 640.262,
+            "seconds": 52.073
+          },
+          {
+            "selector": "#scene-p09 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "text": "खेळूया",
+            "fontPx": 27,
+            "time": 640.262,
+            "seconds": 52.073
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 10 text elements stay under it for 0.5 s or more, the smallest \"कविता 10\" at 17 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "कविता 10",
+        "selector": "div.rgrid > div:nth-of-type(10) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/blocks/recap.html",
+        "bbox": {
+          "x": 1632.83,
+          "y": 520.15,
+          "width": 75.12,
+          "height": 22.42
+        },
+        "time": 692.335,
+        "times": [
+          692.335,
+          692.335,
+          692.335,
+          692.335,
+          692.335,
+          692.335,
+          692.335,
+          692.335,
+          692.335,
+          692.335
+        ],
+        "fontPx": 16.57,
+        "floorPx": 28,
+        "seconds": 9.468,
+        "elements": [
+          {
+            "selector": "div.rgrid > div:nth-of-type(10) > div:nth-of-type(2)",
+            "text": "कविता 10",
+            "fontPx": 16.57,
+            "time": 692.335,
+            "seconds": 9.468
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(9) > div:nth-of-type(2)",
+            "text": "कविता 9",
+            "fontPx": 16.89,
+            "time": 692.335,
+            "seconds": 9.468
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(8) > div:nth-of-type(2)",
+            "text": "कविता 8",
+            "fontPx": 16.99,
+            "time": 692.335,
+            "seconds": 9.468
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "कविता 1",
+            "fontPx": 17,
+            "time": 692.335,
+            "seconds": 9.468
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "कविता 2",
+            "fontPx": 17,
+            "time": 692.335,
+            "seconds": 9.468
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "कविता 3",
+            "fontPx": 17,
+            "time": 692.335,
+            "seconds": 9.468
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "कविता 4",
+            "fontPx": 17,
+            "time": 692.335,
+            "seconds": 9.468
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "कविता 5",
+            "fontPx": 17,
+            "time": 692.335,
+            "seconds": 9.468
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(6) > div:nth-of-type(2)",
+            "text": "कविता 6",
+            "fontPx": 17,
+            "time": 692.335,
+            "seconds": 9.468
+          },
+          {
+            "selector": "div.rgrid > div:nth-of-type(7) > div:nth-of-type(2)",
+            "text": "कविता 7",
+            "fontPx": 17,
+            "time": 692.335,
+            "seconds": 9.468
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 2.3670000000000755,
+    "samples": 210
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "e835f6b0-a9aa-4d45-8cd0-b5d01ad77b76",
+    "revision": "c7b79d84-cf7c-462b-ad13-a214d27f09d4",
+    "report": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\kavita\\hf\\.hyperframes\\artifacts\\checks\\e835f6b0-a9aa-4d45-8cd0-b5d01ad77b76.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.10.36",
+    "latestVersion": "0.10.36",
+    "updateAvailable": false,
+    "checkedAt": "2026-12-11T21:06:39.839Z",
+    "skillsOutdated": 6,
+    "skillsMissing": 0
+  }
+}
