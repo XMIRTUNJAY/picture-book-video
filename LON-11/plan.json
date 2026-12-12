@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "sid": "LON-11",
+ "seconds": 444.71653061224487,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-11",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 31.74,
+   "para_starts": [
+    0.6,
+    13.216,
+    23.324
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 31.74,
+   "seconds": 29.26,
+   "para_starts": [
+    0.6,
+    10.636,
+    21.62
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 61.0,
+   "seconds": 36.788,
+   "para_starts": [
+    0.6,
+    8.98,
+    17.936
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 97.788,
+   "seconds": 31.308,
+   "para_starts": [
+    0.6,
+    15.46
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 129.096,
+   "seconds": 22.616,
+   "para_starts": [
+    0.6,
+    6.976
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 151.712,
+   "seconds": 8.732,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 160.444,
+   "seconds": 204.364,
+   "para_starts": [
+    0.6,
+    64.364,
+    141.928
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 364.808,
+   "seconds": 51.956,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 416.764,
+   "seconds": 21.272,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 438.037,
+   "seconds": 6.68,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "What Matters Now",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
