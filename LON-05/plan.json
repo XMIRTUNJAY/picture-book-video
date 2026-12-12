@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "sid": "LON-05",
+ "seconds": 486.0684353741497,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-05",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 24.696,
+   "para_starts": [
+    0.6,
+    12.964,
+    18.116
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 24.696,
+   "seconds": 38.536,
+   "para_starts": [
+    0.6,
+    12.892,
+    27.704
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 63.232,
+   "seconds": 37.628,
+   "para_starts": [
+    0.6,
+    8.524,
+    17.888
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 100.86,
+   "seconds": 28.692,
+   "para_starts": [
+    0.6,
+    14.512
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 129.552,
+   "seconds": 26.072,
+   "para_starts": [
+    0.6,
+    11.404
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 155.624,
+   "seconds": 8.972,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 164.596,
+   "seconds": 230.492,
+   "para_starts": [
+    0.6,
+    88.416,
+    151.412
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 395.088,
+   "seconds": 57.072,
+   "para_starts": [
+    0.6,
+    4.72
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 452.16,
+   "seconds": 28.02,
+   "para_starts": [
+    0.6,
+    19.348
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 480.18,
+   "seconds": 5.888,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "A Kinder Body",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
