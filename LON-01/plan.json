@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "sid": "LON-01",
+ "seconds": 558.5522902494331,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-01",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 37.92,
+   "para_starts": [
+    0.6,
+    15.712,
+    28.448
+   ]
+  },
+  {
+   "id": "s01-name",
+   "kind": "split",
+   "start": 37.92,
+   "seconds": 57.832,
+   "para_starts": [
+    0.6,
+    13.36,
+    21.848,
+    40.008
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 95.752,
+   "seconds": 58.256,
+   "para_starts": [
+    0.6,
+    13.864,
+    25.328,
+    36.096
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "split",
+   "start": 154.008,
+   "seconds": 50.0,
+   "para_starts": [
+    0.6,
+    17.272,
+    26.264,
+    44.592
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "split",
+   "start": 204.008,
+   "seconds": 50.456,
+   "para_starts": [
+    0.6,
+    12.328,
+    24.032
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 254.464,
+   "seconds": 29.216,
+   "para_starts": [
+    0.6,
+    10.936
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 283.68,
+   "seconds": 158.168,
+   "para_starts": [
+    0.6,
+    36.576,
+    109.288
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 441.848,
+   "seconds": 57.952,
+   "para_starts": [
+    0.6,
+    5.944,
+    17.048
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 499.8,
+   "seconds": 37.824,
+   "para_starts": [
+    0.6,
+    17.704
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 537.624,
+   "seconds": 20.928,
+   "para_starts": [
+    0.6,
+    10.312
+   ]
+  }
+ ],
+ "title": "You Are Not Broken",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
