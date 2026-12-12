@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "sid": "LON-01",
- "seconds": 558.5522902494331,
+ "seconds": 480.8765532879819,
  "fps": 24,
  "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-01",
  "blocks": [
@@ -9,110 +9,110 @@
    "id": "s00-title",
    "kind": "title",
    "start": 0.0,
-   "seconds": 37.92,
+   "seconds": 32.016,
    "para_starts": [
     0.6,
-    15.712,
-    28.448
+    13.54,
+    24.596
    ]
   },
   {
    "id": "s01-name",
    "kind": "split",
-   "start": 37.92,
-   "seconds": 57.832,
+   "start": 32.016,
+   "seconds": 48.064,
    "para_starts": [
     0.6,
-    13.36,
-    21.848,
-    40.008
+    11.14,
+    18.476,
+    32.136
    ]
   },
   {
    "id": "s02-story",
    "kind": "split",
-   "start": 95.752,
-   "seconds": 58.256,
+   "start": 80.08,
+   "seconds": 46.292,
    "para_starts": [
     0.6,
-    13.864,
-    25.328,
-    36.096
+    10.612,
+    18.728,
+    26.532
    ]
   },
   {
    "id": "s03-research",
    "kind": "split",
-   "start": 154.008,
-   "seconds": 50.0,
+   "start": 126.372,
+   "seconds": 39.716,
    "para_starts": [
     0.6,
-    17.272,
-    26.264,
-    44.592
+    13.732,
+    20.876,
+    35.844
    ]
   },
   {
    "id": "s04-pattern",
    "kind": "split",
-   "start": 204.008,
-   "seconds": 50.456,
+   "start": 166.088,
+   "seconds": 43.16,
    "para_starts": [
     0.6,
-    12.328,
-    24.032
+    9.772,
+    19.772
    ]
   },
   {
    "id": "s05-quote",
    "kind": "quote",
-   "start": 254.464,
-   "seconds": 29.216,
+   "start": 209.248,
+   "seconds": 25.844,
    "para_starts": [
     0.6,
-    10.936
+    9.268
    ]
   },
   {
    "id": "s06-practice",
    "kind": "practice",
-   "start": 283.68,
-   "seconds": 158.168,
+   "start": 235.092,
+   "seconds": 147.764,
    "para_starts": [
     0.6,
-    36.576,
-    109.288
+    33.048,
+    103.144
    ]
   },
   {
    "id": "s07-journal",
    "kind": "split",
-   "start": 441.848,
-   "seconds": 57.952,
+   "start": 382.856,
+   "seconds": 50.464,
    "para_starts": [
     0.6,
-    5.944,
-    17.048
+    4.288,
+    12.776
    ]
   },
   {
    "id": "s08-safety",
    "kind": "safety",
-   "start": 499.8,
-   "seconds": 37.824,
+   "start": 433.321,
+   "seconds": 31.392,
    "para_starts": [
     0.6,
-    17.704
+    14.308
    ]
   },
   {
    "id": "s09-close",
    "kind": "quote",
-   "start": 537.624,
-   "seconds": 20.928,
+   "start": 464.713,
+   "seconds": 16.164,
    "para_starts": [
     0.6,
-    10.312
+    8.008
    ]
   }
  ],
