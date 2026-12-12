@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+
+@font-face { font-family:'Fraunces'; src:url('assets/fonts/Fraunces-500.woff2'); font-weight:500; }
+@font-face { font-family:'Fraunces'; src:url('assets/fonts/Fraunces-600.woff2'); font-weight:600; }
+@font-face { font-family:'Fraunces'; src:url('assets/fonts/Fraunces-500-italic.woff2'); font-style:italic; }
+@font-face { font-family:'Newsreader'; src:url('assets/fonts/Newsreader-400.woff2'); font-weight:400; }
+@font-face { font-family:'Newsreader'; src:url('assets/fonts/Newsreader-500.woff2'); font-weight:500; }
+@font-face { font-family:'Newsreader'; src:url('assets/fonts/Newsreader-400-italic.woff2'); font-style:italic; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Bold.ttf'); font-weight:700; }
+:root { --cream:#FBF6EC; --ink:#40342A; --muted:#8A7663; --accent:#9A5B3C; --soft:#F3E6D3; --line:#E7D9C3; }
+* { box-sizing:border-box; }
+html,body { margin:0; width:1920px; height:1080px; overflow:hidden; }
+body { font-family:'Newsreader',Georgia,serif; color:var(--ink); background:var(--cream); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden; background:var(--cream); }
+.label { font-family:'Fraunces',serif; font-size:28px; font-weight:600; letter-spacing:3px;
+  text-transform:uppercase; color:var(--accent); }
+
+
+.bgimg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.brandmark { position:absolute; top:34px; left:56px; z-index:6; display:flex; align-items:center; gap:14px;
+  font-family:'Fraunces',serif; font-weight:600; font-size:24px; color:#fff;
+  text-shadow:0 2px 14px rgba(43,32,24,.55); }
+.brandmark .dot { width:44px; height:44px; border-radius:50%; background:rgba(251,246,236,.92);
+  color:var(--accent); display:grid; place-items:center; font-size:24px; }
+.chippill { display:inline-block; padding:9px 22px; border-radius:999px; background:var(--soft);
+  color:var(--accent); font-family:'Fraunces',serif; font-size:21px; font-weight:600; letter-spacing:2px; }
+.p { font-size:35px; line-height:1.5; margin:0 0 26px; opacity:0; }
+h2.h { font-family:'Fraunces',serif; font-weight:600; font-size:54px; line-height:1.18; margin:14px 0 30px; opacity:0; }
+.hl-r { color:#A61C1C; background:#F9DEDC; font-weight:500; padding:1px 10px; border-radius:8px;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.hl-g { color:#1E6B34; background:#DFF0E2; font-weight:500; padding:1px 10px; border-radius:8px;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.takeaway { background:#EAF3EC; border-left:8px solid #4C956C; border-radius:0 18px 18px 0;
+  padding:24px 30px; }
+.flowchip { display:inline-flex; align-items:center; gap:10px; }
+.flowchip .chip { background:#F9DEDC; color:#A61C1C; font-family:'Fraunces',serif; font-weight:600;
+  font-size:27px; padding:12px 24px; border-radius:999px; }
+.flowchip .arr { color:var(--accent); font-size:32px; font-weight:600; }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="s03-research" data-width="1920" data-height="1080">
+  
+  <div style="position:absolute;inset:0;display:grid;grid-template-columns:1.08fr .92fr">
+    <div style="padding:76px 72px 44px 84px;display:flex;flex-direction:column;justify-content:center">
+      <div style="background:#EEF2EC;border-left:10px solid #3E6B4F;border-radius:0 24px 24px 0;padding:38px 42px 14px">
+        <span id="slabel" style="display:inline-block;background:#3E6B4F;color:#F4F8F0;font-family:'Fraunces',serif;font-weight:600;font-size:23px;letter-spacing:3px;padding:10px 22px;border-radius:999px;opacity:0">What the research says</span>
+        <h2 class="h" id="shead">Relationships predict a good life</h2>
+        <p class="p para0" style="font-size:32px">Bowlby on attachment, and Harry Stack Sullivan on interpersonal life: we become ourselves through other people. Fear of rejection is old protection, not truth.</p><p class="p para1" style="font-size:32px">Robert Waldinger and the Harvard Study of Adult Development, running since 1938: <span class="hl-g">good relationships were the strongest predictor</span> of a happy and healthy later life.</p>
+      </div>
+    </div>
+    <div style="position:relative;overflow:hidden">
+      <img id="bg" class="bgimg" src="assets/images/practice.jpg" alt="" />
+      <div id="srccap" style="position:absolute;left:36px;right:36px;bottom:36px;background:rgba(251,246,236,.94);border-radius:16px;padding:18px 24px;font-size:24px;line-height:1.4;color:#4A3B2C;opacity:0">
+        <span style="font-family:'Fraunces',serif;font-weight:600;color:#3E6B4F">Source · </span>Harvard Study of Adult Development (since 1938), Waldinger et al. — close relationships best predicted health and happiness in later life.</div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var tl = gsap.timeline({paused:true});
+
+  gsap.set("#bg", {opacity:0, scale:1.08});
+  tl.to("#bg", {opacity:1, duration:1.2, ease:"power1.out"}, 0);
+  tl.to("#bg", {scale:1.15, duration:28.884, ease:"none"}, 0);
+  tl.to("#slabel", {opacity:1, duration:.6}, .2);
+  tl.to("#shead", {opacity:1, y:0, duration:.7}, .5);
+  tl.to("#srccap", {opacity:1, duration:.8}, 1.2);
+  tl.to(".para0", {opacity:1, duration:.7, ease:"power1.out"}, 0.6);
+  tl.to(".para1", {opacity:1, duration:.7, ease:"power1.out"}, 13.768);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["s03-research"] = tl;
+  tl.seek(0);
+})();
+</script>
+</body>
+</html>
