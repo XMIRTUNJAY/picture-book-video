@@ -42,7 +42,7 @@
   },
   {
    "id": "s03-research",
-   "kind": "split",
+   "kind": "research",
    "start": 126.372,
    "seconds": 39.716,
    "para_starts": [
@@ -54,7 +54,7 @@
   },
   {
    "id": "s04-pattern",
-   "kind": "split",
+   "kind": "analysis",
    "start": 166.088,
    "seconds": 43.16,
    "para_starts": [

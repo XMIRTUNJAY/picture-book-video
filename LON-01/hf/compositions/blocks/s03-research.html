@@ -33,23 +33,47 @@ body { font-family:'Newsreader',Georgia,serif; color:var(--ink); background:var(
   color:var(--accent); font-family:'Fraunces',serif; font-size:21px; font-weight:600; letter-spacing:2px; }
 .p { font-size:35px; line-height:1.5; margin:0 0 26px; opacity:0; }
 h2.h { font-family:'Fraunces',serif; font-weight:600; font-size:54px; line-height:1.18; margin:14px 0 30px; opacity:0; }
+.hl-r { color:#A61C1C; background:#F9DEDC; font-weight:500; padding:1px 10px; border-radius:8px;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.hl-g { color:#1E6B34; background:#DFF0E2; font-weight:500; padding:1px 10px; border-radius:8px;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.takeaway { background:#EAF3EC; border-left:8px solid #4C956C; border-radius:0 18px 18px 0;
+  padding:24px 30px; }
+.flowchip { display:inline-flex; align-items:center; gap:10px; }
+.flowchip .chip { background:#F9DEDC; color:#A61C1C; font-family:'Fraunces',serif; font-weight:600;
+  font-size:27px; padding:12px 24px; border-radius:999px; }
+.flowchip .arr { color:var(--accent); font-size:32px; font-weight:600; }
 
 </style>
 </head>
 <body>
 <div id="root" data-composition-id="s03-research" data-width="1920" data-height="1080">
-  <div style="position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr"><div style="padding:96px 84px 48px;display:flex;flex-direction:column;justify-content:center"><div class="label" id="slabel">What the research says</div><h2 class="h" id="shead">A signal, not a weakness</h2><p class="p para0">John Bowlby wrote about attachment. Humans need a secure base. Loneliness is not weakness. It is a signal that the need for closeness is unmet.</p><p class="p para1">Sigmund Freud on mourning also helps: loss must be named before it can soften.</p><p class="p para2">And in a 2015 meta-analysis by Holt-Lunstad and colleagues, across many studies, loneliness and social isolation raised the risk of early death, comparable in size to well-known health risks.</p><p class="p para3">Connection is health, not luxury.</p></div><div style="position:relative;overflow:hidden"><img id="bg" class="bgimg" src="assets/images/practice.jpg" alt="" /></div></div>
+  
+  <div style="position:absolute;inset:0;display:grid;grid-template-columns:1.08fr .92fr">
+    <div style="padding:76px 72px 44px 84px;display:flex;flex-direction:column;justify-content:center">
+      <div style="background:#EEF2EC;border-left:10px solid #3E6B4F;border-radius:0 24px 24px 0;padding:38px 42px 14px">
+        <span id="slabel" style="display:inline-block;background:#3E6B4F;color:#F4F8F0;font-family:'Fraunces',serif;font-weight:600;font-size:23px;letter-spacing:3px;padding:10px 22px;border-radius:999px;opacity:0">What the research says</span>
+        <h2 class="h" id="shead">A signal, not a weakness</h2>
+        <p class="p para0" style="font-size:32px">John Bowlby wrote about attachment. Humans need a secure base. <span class="hl-r">Loneliness is not weakness</span>. It is a <span class="hl-g">signal that the need for closeness is unmet</span>.</p><p class="p para1" style="font-size:32px">Sigmund Freud on mourning also helps: loss must be <span class="hl-g">named</span> before it can soften.</p><p class="p para2" style="font-size:32px">And in a 2015 meta-analysis by Holt-Lunstad and colleagues, across many studies, <span class="hl-r">loneliness and social isolation raised the risk of early death</span>, comparable in size to well-known health risks.</p><p class="p para3" style="font-size:32px"><span class="hl-g">Connection is health, not luxury.</span></p>
+      </div>
+    </div>
+    <div style="position:relative;overflow:hidden">
+      <img id="bg" class="bgimg" src="assets/images/practice.jpg" alt="" />
+      <div id="srccap" style="position:absolute;left:36px;right:36px;bottom:36px;background:rgba(251,246,236,.94);border-radius:16px;padding:18px 24px;font-size:24px;line-height:1.4;color:#4A3B2C;opacity:0">
+        <span style="font-family:'Fraunces',serif;font-weight:600;color:#3E6B4F">Source · </span>Holt-Lunstad et al. (2015), meta-analysis, Perspectives on Psychological Science ? loneliness and social isolation raised early-death risk, comparable to well-known health risks.</div>
+    </div>
+  </div>
 </div>
 <script>
 (function(){
   var tl = gsap.timeline({paused:true});
 
   gsap.set("#bg", {opacity:0, scale:1.08});
-  gsap.set(["#slabel","#shead"], {opacity:0, y:22});
   tl.to("#bg", {opacity:1, duration:1.2, ease:"power1.out"}, 0);
   tl.to("#bg", {scale:1.15, duration:39.716, ease:"none"}, 0);
-  tl.to("#slabel", {opacity:1, y:0, duration:.6}, .2);
+  tl.to("#slabel", {opacity:1, duration:.6}, .2);
   tl.to("#shead", {opacity:1, y:0, duration:.7}, .5);
+  tl.to("#srccap", {opacity:1, duration:.8}, 1.2);
   tl.to(".para0", {opacity:1, duration:.7, ease:"power1.out"}, 0.6);
   tl.to(".para1", {opacity:1, duration:.7, ease:"power1.out"}, 13.732);
   tl.to(".para2", {opacity:1, duration:.7, ease:"power1.out"}, 20.876);

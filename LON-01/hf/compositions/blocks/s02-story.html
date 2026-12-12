@@ -33,12 +33,22 @@ body { font-family:'Newsreader',Georgia,serif; color:var(--ink); background:var(
   color:var(--accent); font-family:'Fraunces',serif; font-size:21px; font-weight:600; letter-spacing:2px; }
 .p { font-size:35px; line-height:1.5; margin:0 0 26px; opacity:0; }
 h2.h { font-family:'Fraunces',serif; font-weight:600; font-size:54px; line-height:1.18; margin:14px 0 30px; opacity:0; }
+.hl-r { color:#A61C1C; background:#F9DEDC; font-weight:500; padding:1px 10px; border-radius:8px;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.hl-g { color:#1E6B34; background:#DFF0E2; font-weight:500; padding:1px 10px; border-radius:8px;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.takeaway { background:#EAF3EC; border-left:8px solid #4C956C; border-radius:0 18px 18px 0;
+  padding:24px 30px; }
+.flowchip { display:inline-flex; align-items:center; gap:10px; }
+.flowchip .chip { background:#F9DEDC; color:#A61C1C; font-family:'Fraunces',serif; font-weight:600;
+  font-size:27px; padding:12px 24px; border-radius:999px; }
+.flowchip .arr { color:var(--accent); font-size:32px; font-weight:600; }
 
 </style>
 </head>
 <body>
 <div id="root" data-composition-id="s02-story" data-width="1920" data-height="1080">
-  <div style="position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr"><div style="position:relative;overflow:hidden"><img id="bg" class="bgimg" src="assets/images/hero.jpg" alt="" /></div><div style="padding:96px 84px 48px;display:flex;flex-direction:column;justify-content:center"><div class="label" id="slabel">A small true-feeling story</div><h2 class="h" id="shead">Maya, and the words she finally said</h2><p class="p para0">Maya lived in a busy city, with colleagues, family calls, and a full calendar. Still, at night she felt a hollow ache.</p><p class="p para1">She thought, something is wrong with me. One evening she finally said out loud: I feel lonely.</p><p class="p para2">Nothing dramatic changed that night, but the shame loosened. Naming it was her first honest step.</p><p class="p para3">It let her ask for the kind of closeness she actually missed: to be heard, not just to be around people.</p></div></div>
+  <div style="position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr"><div style="position:relative;overflow:hidden"><img id="bg" class="bgimg" src="assets/images/hero.jpg" alt="" /></div><div style="padding:96px 84px 48px;display:flex;flex-direction:column;justify-content:center"><div class="label" id="slabel">A small true-feeling story</div><h2 class="h" id="shead">Maya, and the words she finally said</h2><p class="p para0">Maya lived in a busy city, with colleagues, family calls, and a full calendar. Still, at night she felt a <span class="hl-r">hollow ache</span>.</p><p class="p para1">She thought, <span class="hl-r">something is wrong with me</span>. One evening she finally said out loud: <span class="hl-r">I feel lonely</span>.</p><p class="p para2">Nothing dramatic changed that night, but the shame loosened. Naming it was her first honest step.</p><p class="p para3">It let her ask for the kind of closeness she actually missed: <span class="hl-g">to be heard</span>, not just to be around people.</p></div></div>
 </div>
 <script>
 (function(){

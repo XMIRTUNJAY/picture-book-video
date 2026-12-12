@@ -33,6 +33,16 @@ body { font-family:'Newsreader',Georgia,serif; color:var(--ink); background:var(
   color:var(--accent); font-family:'Fraunces',serif; font-size:21px; font-weight:600; letter-spacing:2px; }
 .p { font-size:35px; line-height:1.5; margin:0 0 26px; opacity:0; }
 h2.h { font-family:'Fraunces',serif; font-weight:600; font-size:54px; line-height:1.18; margin:14px 0 30px; opacity:0; }
+.hl-r { color:#A61C1C; background:#F9DEDC; font-weight:500; padding:1px 10px; border-radius:8px;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.hl-g { color:#1E6B34; background:#DFF0E2; font-weight:500; padding:1px 10px; border-radius:8px;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.takeaway { background:#EAF3EC; border-left:8px solid #4C956C; border-radius:0 18px 18px 0;
+  padding:24px 30px; }
+.flowchip { display:inline-flex; align-items:center; gap:10px; }
+.flowchip .chip { background:#F9DEDC; color:#A61C1C; font-family:'Fraunces',serif; font-weight:600;
+  font-size:27px; padding:12px 24px; border-radius:999px; }
+.flowchip .arr { color:var(--accent); font-size:32px; font-weight:600; }
 
 </style>
 </head>
@@ -43,7 +53,7 @@ h2.h { font-family:'Fraunces',serif; font-weight:600; font-size:54px; line-heigh
     <div style="padding:84px 70px 40px 84px;display:flex;flex-direction:column;justify-content:center">
       <div class="label" id="plabel">Practice with us · Name, Breathe, Notice</div>
       <h2 class="h" id="phead">Sit somewhere you feel a little safe</h2>
-      <div class="step step0" style="opacity:0;background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 28px;margin-bottom:20px"><div style="font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:var(--accent);margin-bottom:8px">Step 1 · Name</div><div style="font-size:30px;line-height:1.45">Put both feet on the floor. Say silently: right now I feel lonely, or lost, or tired. Use the truest word, not the perfect word.</div></div><div class="step step1" style="opacity:0;background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 28px;margin-bottom:20px"><div style="font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:var(--accent);margin-bottom:8px">Step 2 · Breathe</div><div style="font-size:30px;line-height:1.45">Take three slow breaths. Breathe in through your nose, out a little longer through your mouth. Let your shoulders drop.</div></div><div class="step step2" style="opacity:0;background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 28px;margin-bottom:20px"><div style="font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:var(--accent);margin-bottom:8px">Step 3 · Notice</div><div style="font-size:30px;line-height:1.45">Name one thing you can see, one sound you can hear, and one point of contact, like your hands on your lap. This brings you back to this moment.</div></div>
+      <div class="step step0" style="opacity:0;background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 28px;margin-bottom:20px"><div style="font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:var(--accent);margin-bottom:8px">Step 1 · Name</div><div style="font-size:30px;line-height:1.45">Put both feet on the floor. Say silently: right now I feel <span class="hl-r">lonely</span>, or <span class="hl-r">lost</span>, or <span class="hl-r">tired</span>. Use the truest word, not the perfect word.</div></div><div class="step step1" style="opacity:0;background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 28px;margin-bottom:20px"><div style="font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:var(--accent);margin-bottom:8px">Step 2 · Breathe</div><div style="font-size:30px;line-height:1.45">Take three slow breaths. Breathe in through your nose, out a little longer through your mouth. Let your shoulders drop.</div></div><div class="step step2" style="opacity:0;background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 28px;margin-bottom:20px"><div style="font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:var(--accent);margin-bottom:8px">Step 3 · Notice</div><div style="font-size:30px;line-height:1.45">Name one thing you can see, one sound you can hear, and one point of contact, like your hands on your lap. This brings you back to this moment.</div></div>
     </div>
     <div style="position:relative;overflow:hidden">
       <img id="bg" class="bgimg" src="assets/images/practice.jpg" alt="" />
