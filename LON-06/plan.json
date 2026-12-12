@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "sid": "LON-06",
+ "seconds": 454.8325396825397,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-06",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 32.184,
+   "para_starts": [
+    0.6,
+    13.672,
+    24.188
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 32.184,
+   "seconds": 32.464,
+   "para_starts": [
+    0.6,
+    10.96,
+    19.916
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 64.648,
+   "seconds": 36.44,
+   "para_starts": [
+    0.6,
+    8.86,
+    16.952
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 101.088,
+   "seconds": 26.928,
+   "para_starts": [
+    0.6,
+    13.936
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 128.016,
+   "seconds": 22.148,
+   "para_starts": [
+    0.6,
+    7.72
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 150.164,
+   "seconds": 12.716,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 162.88,
+   "seconds": 208.836,
+   "para_starts": [
+    0.6,
+    58.512,
+    144.276
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 371.716,
+   "seconds": 53.904,
+   "para_starts": [
+    0.6,
+    4.336
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 425.62,
+   "seconds": 20.756,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 446.377,
+   "seconds": 8.456,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "Making Room for Quiet",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
