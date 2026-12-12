@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "sid": "LON-08",
+ "seconds": 463.7486167800453,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-08",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 27.516,
+   "para_starts": [
+    0.6,
+    9.892,
+    19.664
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 27.516,
+   "seconds": 41.632,
+   "para_starts": [
+    0.6,
+    15.472,
+    28.628
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 69.148,
+   "seconds": 38.024,
+   "para_starts": [
+    0.6,
+    12.496,
+    22.592
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 107.172,
+   "seconds": 27.192,
+   "para_starts": [
+    0.6,
+    14.68
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 134.364,
+   "seconds": 23.768,
+   "para_starts": [
+    0.6,
+    9.268
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 158.132,
+   "seconds": 10.4,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 168.532,
+   "seconds": 204.584,
+   "para_starts": [
+    0.6,
+    75.156,
+    140.396
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 373.117,
+   "seconds": 53.28,
+   "para_starts": [
+    0.6,
+    4.072
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 426.397,
+   "seconds": 30.648,
+   "para_starts": [
+    0.6,
+    21.472
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 457.045,
+   "seconds": 6.704,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "Being Seen",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
