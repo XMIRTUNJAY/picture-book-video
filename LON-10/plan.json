@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "sid": "LON-10",
+ "seconds": 421.58047619047625,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-10",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 31.992,
+   "para_starts": [
+    0.6,
+    12.28,
+    23.576
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 31.992,
+   "seconds": 29.848,
+   "para_starts": [
+    0.6,
+    12.16,
+    22.172
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 61.84,
+   "seconds": 34.22,
+   "para_starts": [
+    0.6,
+    8.932,
+    17.456
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 96.06,
+   "seconds": 27.6,
+   "para_starts": [
+    0.6,
+    13.6
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 123.66,
+   "seconds": 23.624,
+   "para_starts": [
+    0.6,
+    8.812
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 147.284,
+   "seconds": 8.036,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 155.32,
+   "seconds": 187.624,
+   "para_starts": [
+    0.6,
+    64.364,
+    125.092
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 342.944,
+   "seconds": 51.308,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 394.252,
+   "seconds": 21.272,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 415.524,
+   "seconds": 6.056,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "Carrying It Forward",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
