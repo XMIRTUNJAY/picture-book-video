@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "sid": "LON-03",
+ "seconds": 464.97267573696143,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-03",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 28.704,
+   "para_starts": [
+    0.6,
+    9.508,
+    21.74
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 28.704,
+   "seconds": 39.784,
+   "para_starts": [
+    0.6,
+    15.868,
+    27.404
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 68.488,
+   "seconds": 39.8,
+   "para_starts": [
+    0.6,
+    13.624,
+    22.316
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 108.288,
+   "seconds": 31.044,
+   "para_starts": [
+    0.6,
+    17.308
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 139.332,
+   "seconds": 28.004,
+   "para_starts": [
+    0.6,
+    12.568
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 167.336,
+   "seconds": 15.236,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 182.573,
+   "seconds": 198.204,
+   "para_starts": [
+    0.6,
+    63.572,
+    140.228
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 380.777,
+   "seconds": 54.744,
+   "para_starts": [
+    0.6,
+    5.176
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 435.521,
+   "seconds": 21.272,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 456.793,
+   "seconds": 8.18,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "The Quiet Stories We Tell Ourselves",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
