@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "sid": "LON-02",
+ "seconds": 457.08446712018144,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-02",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 37.14,
+   "para_starts": [
+    0.6,
+    20.416,
+    29.816
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 37.14,
+   "seconds": 33.82,
+   "para_starts": [
+    0.6,
+    12.652,
+    27.068
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 70.96,
+   "seconds": 41.408,
+   "para_starts": [
+    0.6,
+    11.416,
+    20.336
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 112.368,
+   "seconds": 35.208,
+   "para_starts": [
+    0.6,
+    19.288
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 147.576,
+   "seconds": 26.312,
+   "para_starts": [
+    0.6,
+    9.616
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 173.888,
+   "seconds": 13.736,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 187.624,
+   "seconds": 184.664,
+   "para_starts": [
+    0.6,
+    65.144,
+    127.432
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 372.288,
+   "seconds": 55.968,
+   "para_starts": [
+    0.6,
+    4.072
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 428.256,
+   "seconds": 19.148,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 447.404,
+   "seconds": 9.68,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "When Life Shifts",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
