@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "sid": "LON-12",
+ "seconds": 437.9125170068027,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-12",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 28.956,
+   "para_starts": [
+    0.6,
+    11.236,
+    20.672
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 28.956,
+   "seconds": 30.184,
+   "para_starts": [
+    0.6,
+    12.76,
+    20.252
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 59.14,
+   "seconds": 36.332,
+   "para_starts": [
+    0.6,
+    12.16,
+    22.292
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 95.472,
+   "seconds": 27.312,
+   "para_starts": [
+    0.6,
+    13.12
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 122.784,
+   "seconds": 21.236,
+   "para_starts": [
+    0.6,
+    5.944
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 144.02,
+   "seconds": 8.492,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 152.512,
+   "seconds": 204.712,
+   "para_starts": [
+    0.6,
+    69.204,
+    136.356
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 357.224,
+   "seconds": 50.984,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 408.208,
+   "seconds": 20.756,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 428.965,
+   "seconds": 8.948,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "Begin Again, Gently",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
