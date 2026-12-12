@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "sid": "LON-04",
+ "seconds": 455.196485260771,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-04",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 27.036,
+   "para_starts": [
+    0.6,
+    10.828,
+    19.352
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 27.036,
+   "seconds": 42.844,
+   "para_starts": [
+    0.6,
+    13.648,
+    31.376
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 69.88,
+   "seconds": 35.648,
+   "para_starts": [
+    0.6,
+    10.948,
+    19.448
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 105.528,
+   "seconds": 29.712,
+   "para_starts": [
+    0.6,
+    13.576
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 135.24,
+   "seconds": 25.04,
+   "para_starts": [
+    0.6,
+    9.7
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 160.28,
+   "seconds": 8.588,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 168.868,
+   "seconds": 182.756,
+   "para_starts": [
+    0.6,
+    53.812,
+    121.592
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 351.624,
+   "seconds": 75.248,
+   "para_starts": [
+    0.6,
+    5.224
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 426.872,
+   "seconds": 20.756,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 447.628,
+   "seconds": 7.568,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "Steadying Your Day",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
