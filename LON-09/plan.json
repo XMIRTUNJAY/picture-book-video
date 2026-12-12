@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "sid": "LON-09",
+ "seconds": 460.8685487528345,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\loneliness\\LON-09",
+ "blocks": [
+  {
+   "id": "s00-title",
+   "kind": "title",
+   "start": 0.0,
+   "seconds": 29.352,
+   "para_starts": [
+    0.6,
+    12.184,
+    21.932
+   ]
+  },
+  {
+   "id": "s01-idea",
+   "kind": "split",
+   "start": 29.352,
+   "seconds": 33.592,
+   "para_starts": [
+    0.6,
+    11.104,
+    25.868
+   ]
+  },
+  {
+   "id": "s02-story",
+   "kind": "split",
+   "start": 62.944,
+   "seconds": 35.42,
+   "para_starts": [
+    0.6,
+    6.376,
+    14.18
+   ]
+  },
+  {
+   "id": "s03-research",
+   "kind": "research",
+   "start": 98.364,
+   "seconds": 29.916,
+   "para_starts": [
+    0.6,
+    13.312
+   ]
+  },
+  {
+   "id": "s04-pattern",
+   "kind": "analysis",
+   "start": 128.28,
+   "seconds": 27.524,
+   "para_starts": [
+    0.6,
+    10.612
+   ]
+  },
+  {
+   "id": "s05-quote",
+   "kind": "quote",
+   "start": 155.804,
+   "seconds": 10.856,
+   "para_starts": [
+    0.6
+   ]
+  },
+  {
+   "id": "s06-practice",
+   "kind": "practice",
+   "start": 166.66,
+   "seconds": 202.4,
+   "para_starts": [
+    0.6,
+    65.672,
+    137.696
+   ]
+  },
+  {
+   "id": "s07-journal",
+   "kind": "split",
+   "start": 369.06,
+   "seconds": 53.928,
+   "para_starts": [
+    0.6,
+    4.696
+   ]
+  },
+  {
+   "id": "s08-safety",
+   "kind": "safety",
+   "start": 422.988,
+   "seconds": 29.532,
+   "para_starts": [
+    0.6,
+    21.472
+   ]
+  },
+  {
+   "id": "s09-close",
+   "kind": "quote",
+   "start": 452.521,
+   "seconds": 8.348,
+   "para_starts": [
+    0.6
+   ]
+  }
+ ],
+ "title": "Belonging",
+ "series": "Coping with Loneliness & Feeling Lost"
+}
